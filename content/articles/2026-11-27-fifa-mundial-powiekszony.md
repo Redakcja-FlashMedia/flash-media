@@ -6,7 +6,7 @@ author: Redakcja Flash Media
 featured: false
 draft: false
 cover: /assets/covers/cover-fifa.jpg
-coverAlt: Grafika działu Sport Świat — Flash Media
+coverAlt: Finał Mistrzostw Świata FIFA 2018 (Wikimedia Commons)
 excerpt: FIFA ogłosiła decyzję o powiększeniu mistrzostw świata. Wiemy, kto będzie gospodarzem kolejnego turnieju.
 instagramCaption: Mundial powiększony — co to oznacza?
 ---

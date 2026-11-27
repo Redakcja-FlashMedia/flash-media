@@ -6,7 +6,7 @@ author: Redakcja Flash Media
 featured: false
 draft: false
 cover: /assets/covers/cover-lewandowski.jpg
-coverAlt: Grafika działu Sport Polska — Flash Media
+coverAlt: Robert Lewandowski w akcji w meczu Bundesligi (Wikimedia Commons)
 excerpt: Robert Lewandowski walczy o mistrzostwo MLS z Chicago Fire. Sprawdź, gdzie i o której oglądać mecz z Charlotte FC.
 instagramCaption: Lewandowski w MLS — czy to będzie mistrzostwo?
 ---

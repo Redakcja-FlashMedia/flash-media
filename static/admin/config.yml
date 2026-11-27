@@ -1,6 +1,6 @@
 backend:
   name: github
-  repo: MaciejMajtczak/flash-media
+  repo: Redakcja-FlashMedia/flash-media
   branch: main
   base_url: https://sveltia-cms-auth.YOUR_SUBDOMAIN.workers.dev
 

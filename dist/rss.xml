@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Flash Media</title>
+    <link>https://flash-media.pages.dev</link>
+    <description>Niezależny portal informacyjny relacjonujący najważniejsze wydarzenia sportowe w Polsce i na świecie oraz koncerty i festiwale muzyczne.</description>
+    <language>pl-PL</language>
+    <item>
+        <title>Startuje Flash Media — nowy portal ze sportem, koncertami i relacjami na żywo</title>
+        <link>https://flash-media.pages.dev/artykuly/start-portalu-flash-media/</link>
+        <guid>https://flash-media.pages.dev/artykuly/start-portalu-flash-media/</guid>
+        <pubDate>Fri, 27 Nov 2026 17:00:00 GMT</pubDate>
+        <category>Wydarzenia</category>
+        <description>Uruchamiamy nowy serwis informacyjny poświęcony polskiemu i światowemu sportowi oraz koncertom i festiwalom. Będziemy blisko trybun, hal i największych scen.</description>
+      </item>
+<item>
+        <title>[Przykładowy szablon] Sport Polska: jak przygotować zapowiedź meczu lub relację ze stadionu</title>
+        <link>https://flash-media.pages.dev/artykuly/szablon-relacji-sport-polska/</link>
+        <guid>https://flash-media.pages.dev/artykuly/szablon-relacji-sport-polska/</guid>
+        <pubDate>Thu, 26 Nov 2026 15:30:00 GMT</pubDate>
+        <category>Sport Polska</category>
+        <description>Przykładowy artykuł demonstracyjny pokazujący układ newsa sportowego. Zastąp go własną relacją w panelu administratora przed wysyłką wniosków o akredytacje.</description>
+      </item>
+<item>
+        <title>[Przykładowy szablon] Koncerty i wydarzenia: schemat zapowiedzi oraz fotorelacji</title>
+        <link>https://flash-media.pages.dev/artykuly/szablon-relacji-koncertowej/</link>
+        <guid>https://flash-media.pages.dev/artykuly/szablon-relacji-koncertowej/</guid>
+        <pubDate>Wed, 25 Nov 2026 13:00:00 GMT</pubDate>
+        <category>Koncerty i Wydarzenia</category>
+        <description>Przykładowy szablon artykułu koncertowego i eventowego. Wykorzystaj go jako wzór pierwszych zapowiedzi przed festiwalami i koncertami w Polsce.</description>
+      </item>
+  </channel>
+</rss>

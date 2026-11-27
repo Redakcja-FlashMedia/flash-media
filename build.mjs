@@ -9,7 +9,10 @@ const DIST_DIR = path.join(ROOT, "dist");
 const CATEGORIES = [
   "Sport Polska",
   "Sport Świat",
-  "Koncerty i Wydarzenia",
+  "Łódź",
+  "Polska",
+  "Gwiazdy",
+  "Programy TV",
   "Wydarzenia",
   "Relacje na żywo"
 ];
@@ -281,7 +284,12 @@ function renderLayout({ settings, title, description, currentPath, ogImage, ogTy
     { label: "Start", href: "/" },
     { label: "Sport Polska", href: "/kategoria/sport-polska/" },
     { label: "Sport Świat", href: "/kategoria/sport-swiat/" },
-    { label: "Koncerty i Wydarzenia", href: "/kategoria/koncerty-i-wydarzenia/" },
+    { label: "Łódź", href: "/kategoria/lodz/" },
+    { label: "Polska", href: "/kategoria/polska/" },
+    { label: "Gwiazdy", href: "/kategoria/gwiazdy/" },
+    { label: "Programy TV", href: "/kategoria/programy-tv/" },
+    { label: "Pogoda", href: "/pogoda/" },
+    { label: "Quizy", href: "/quizy/" },
     { label: "O redakcji", href: "/o-redakcji/" },
     { label: "Akredytacje", href: "/akredytacje/" }
   ];
@@ -330,7 +338,7 @@ function renderLayout({ settings, title, description, currentPath, ogImage, ogTy
     <div class="container header-main">
       <a class="brand" href="/" aria-label="${escapeHtml(settings.siteName)} — strona główna">
         <img class="brand-logo" src="/assets/logo.svg" alt="${escapeHtml(settings.siteName)}" width="180" height="36" />
-        <span class="brand-tagline">Sport &bull; Koncerty &bull; Wydarzenia</span>
+        <span class="brand-tagline">Sport &bull; Łódź &bull; Polska &bull; Gwiazdy</span>
       </a>
       <div class="header-actions">
         <a class="btn btn-outline-light" href="${escapeHtml(safeUrl(settings.instagramUrl))}" target="_blank" rel="noopener noreferrer">Instagram</a>
@@ -363,8 +371,13 @@ function renderLayout({ settings, title, description, currentPath, ogImage, ogTy
           <ul class="footer-links">
             <li><a href="/kategoria/sport-polska/">Sport Polska</a></li>
             <li><a href="/kategoria/sport-swiat/">Sport Świat</a></li>
-            <li><a href="/kategoria/koncerty-i-wydarzenia/">Koncerty i Wydarzenia</a></li>
+            <li><a href="/kategoria/lodz/">Łódź</a></li>
+            <li><a href="/kategoria/polska/">Polska</a></li>
+            <li><a href="/kategoria/gwiazdy/">Gwiazdy</a></li>
+            <li><a href="/kategoria/programy-tv/">Programy TV</a></li>
             <li><a href="/kategoria/relacje-na-zywo/">Relacje na żywo</a></li>
+            <li><a href="/pogoda/">Pogoda</a></li>
+            <li><a href="/quizy/">Quizy</a></li>
           </ul>
         </div>
         <div>

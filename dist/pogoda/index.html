@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pogoda — Łódź i Polska | Flash Media</title>
+  <meta name="description" content="Aktualna pogoda i prognoza dla Łodzi i wybranych miast w Polsce. Dane z otwartego serwisu meteorologicznego." />
+  <link rel="canonical" href="https://flash-media.pages.dev/pogoda/" />
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+  <link rel="alternate" type="application/rss+xml" title="Flash Media RSS" href="/rss.xml" />
+  <meta property="og:locale" content="pl_PL" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Pogoda — Łódź i Polska | Flash Media" />
+  <meta property="og:description" content="Aktualna pogoda i prognoza dla Łodzi i wybranych miast w Polsce. Dane z otwartego serwisu meteorologicznego." />
+  <meta property="og:url" content="https://flash-media.pages.dev/pogoda/" />
+  <meta property="og:image" content="https://flash-media.pages.dev/assets/og-default.png" />
+  <link rel="stylesheet" href="/assets/style.css" />
+</head>
+<body>
+  <div class="top-strip">
+    <div class="container top-strip-inner">
+      <div class="top-strip-left">
+        <span class="pulse-dot" aria-hidden="true"></span>
+        <span>Flash Media • Sport z Polski i świata • Koncerty • Wydarzenia na żywo</span>
+      </div>
+      <div class="top-strip-links">
+        <a href="/akredytacje/">Dla biur prasowych</a>
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">IG: @flashmedia.pl</a>
+        <a href="/admin/">Panel redakcji</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-main">
+      <a class="brand" href="/" aria-label="Flash Media — strona główna">
+        <img class="brand-logo" src="/assets/logo.svg" alt="Flash Media" width="180" height="36" />
+        <span class="brand-tagline">Sport &bull; Łódź &bull; Polska &bull; Gwiazdy</span>
+      </a>
+      <div class="header-actions">
+        <a class="btn btn-outline-light" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a class="btn btn-accent" href="/akredytacje/">Akredytacje</a>
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-label="Otwórz menu">☰</button>
+      </div>
+    </div>
+    <nav class="site-nav" aria-label="Główna nawigacja">
+      <div class="container">
+        <ul class="nav-list" data-nav-list><li><a href="/">Start</a></li><li><a href="/kategoria/sport-polska/">Sport Polska</a></li><li><a href="/kategoria/sport-swiat/">Sport Świat</a></li><li><a href="/kategoria/lodz/">Łódź</a></li><li><a href="/kategoria/polska/">Polska</a></li><li><a href="/kategoria/gwiazdy/">Gwiazdy</a></li><li><a href="/kategoria/programy-tv/">Programy TV</a></li><li><a href="/pogoda/" aria-current="page">Pogoda</a></li><li><a href="/quizy/">Quizy</a></li><li><a href="/o-redakcji/">O redakcji</a></li><li><a href="/akredytacje/">Akredytacje</a></li></ul>
+      </div>
+    </nav>
+  </header>
+
+  <main class="main-wrap">
+    <div class="container">
+      
+    <div class="page-shell">
+      <article class="article-panel">
+        <div class="breadcrumbs">
+          <a href="/">Start</a>
+          <span>/</span>
+          <span>Pogoda — Łódź i Polska</span>
+        </div>
+        <h1 class="article-title">Pogoda — Łódź i Polska</h1>
+        <p class="article-lead">Aktualna pogoda i prognoza dla Łodzi i wybranych miast w Polsce. Dane z otwartego serwisu meteorologicznego.</p>
+        <div class="prose"><p>&lt;div class=&quot;weather-box&quot;&gt; &lt;h2&gt;Aktualna pogoda&lt;/h2&gt; &lt;p class=&quot;weather-note&quot;&gt;Dane pobierane na żywo z &lt;a href=&quot;https://open-meteo.com&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Open-Meteo&lt;/a&gt;. Odśwież stronę, aby zaktualizować.&lt;/p&gt; &lt;div id=&quot;weather-grid&quot; class=&quot;weather-grid&quot;&gt;Ładowanie danych pogodowych…&lt;/div&gt; &lt;/div&gt;</p>
+<p>&lt;script&gt; (function () { const cities = [ { name: &quot;Łódź&quot;, lat: 51.7592, lon: 19.4560 }, { name: &quot;Warszawa&quot;, lat: 52.2297, lon: 21.0122 }, { name: &quot;Kraków&quot;, lat: 50.0647, lon: 19.9450 }, { name: &quot;Gdańsk&quot;, lat: 54.3520, lon: 18.6466 }, { name: &quot;Wrocław&quot;, lat: 51.1079, lon: 17.0385 } ];</p>
+<p>const codeMap = { 0: &quot;Bezchmurnie&quot;, 1: &quot;Głównie bezchmurnie&quot;, 2: &quot;Częściowe zachmurzenie&quot;, 3: &quot;Zachmurzenie całkowite&quot;, 45: &quot;Mgła&quot;, 48: &quot;Mgła z osadem&quot;, 51: &quot;Mżawka słaba&quot;, 53: &quot;Mżawka umiarkowana&quot;, 55: &quot;Mżawka gęsta&quot;, 61: &quot;Deszcz słaby&quot;, 63: &quot;Deszcz umiarkowany&quot;, 65: &quot;Deszcz silny&quot;, 71: &quot;Śnieg słaby&quot;, 73: &quot;Śnieg umiarkowany&quot;, 75: &quot;Śnieg silny&quot;, 80: &quot;Przelotne opady&quot;, 81: &quot;Przelotne opady umiarkowane&quot;, 82: &quot;Przelotne opady silne&quot;, 95: &quot;Burza&quot;, 96: &quot;Burza z gradem&quot;, 99: &quot;Burza z silnym gradem&quot; };</p>
+<p>function card(c, data) { const cur = data.current; const desc = codeMap[cur.weather_code] || &quot;—&quot;; const t = Math.round(cur.temperature_2m); const feels = Math.round(cur.apparent_temperature); const wind = Math.round(cur.wind_speed_10m); const hum = cur.relative_humidity_2m; return <code>&lt;article class=&quot;weather-card&quot;&gt; &lt;h3&gt;${c.name}&lt;/h3&gt; &lt;div class=&quot;weather-temp&quot;&gt;${t}°C&lt;/div&gt; &lt;div class=&quot;weather-desc&quot;&gt;${desc}&lt;/div&gt; &lt;ul class=&quot;weather-meta&quot;&gt; &lt;li&gt;Odczuwalna: ${feels}°C&lt;/li&gt; &lt;li&gt;Wiatr: ${wind} km/h&lt;/li&gt; &lt;li&gt;Wilgotność: ${hum}%&lt;/li&gt; &lt;/ul&gt; &lt;/article&gt;</code>; }</p>
+<p>const grid = document.getElementById(&quot;weather-grid&quot;); Promise.all(cities.map(c =&gt; fetch(<code>https://api.open-meteo.com/v1/forecast?latitude=${c.lat}&amp;longitude=${c.lon}&amp;current=temperature_2m,apparent_temperature,relative_humidity_2m,wind_speed_10m,weather_code&amp;timezone=Europe/Warsaw</code>) .then(r =&gt; r.json()).then(d =&gt; card(c, d)) )).then(cards =&gt; { grid.innerHTML = cards.join(&quot;&quot;); }).catch(() =&gt; { grid.innerHTML = &quot;&lt;p&gt;Nie udało się pobrać danych pogodowych. Spróbuj ponownie za chwilę.&lt;/p&gt;&quot;; }); })(); &lt;/script&gt;</p>
+<p>&lt;p class=&quot;weather-note&quot;&gt;Pełne prognozy i ostrzeżenia IMGW znajdziesz na &lt;a href=&quot;https://meteo.imgw.pl&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;meteo.imgw.pl&lt;/a&gt; oraz &lt;a href=&quot;https://www.meteo.pl&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;meteo.pl&lt;/a&gt;.&lt;/p&gt;</p></div>
+      </article>
+      <aside class="sidebar-stack">
+        
+        <div class="panel-card panel-card-ig">
+          <h2>Profil @flashmedia.pl</h2>
+          <p>Bieżące relacje z wydarzeń sportowych i koncertów prosto z miejsca akcji.</p>
+          <a class="btn btn-accent" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Otwórz Instagram</a>
+        </div>
+      </aside>
+    </div>
+  
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img src="/assets/logo.svg" alt="Flash Media" width="160" height="32" />
+          <p>Niezależny portal informacyjny relacjonujący najważniejsze wydarzenia sportowe w Polsce i na świecie oraz koncerty i festiwale muzyczne.</p>
+        </div>
+        <div>
+          <h2 class="footer-title">Działy</h2>
+          <ul class="footer-links">
+            <li><a href="/kategoria/sport-polska/">Sport Polska</a></li>
+            <li><a href="/kategoria/sport-swiat/">Sport Świat</a></li>
+            <li><a href="/kategoria/lodz/">Łódź</a></li>
+            <li><a href="/kategoria/polska/">Polska</a></li>
+            <li><a href="/kategoria/gwiazdy/">Gwiazdy</a></li>
+            <li><a href="/kategoria/programy-tv/">Programy TV</a></li>
+            <li><a href="/kategoria/relacje-na-zywo/">Relacje na żywo</a></li>
+            <li><a href="/pogoda/">Pogoda</a></li>
+            <li><a href="/quizy/">Quizy</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer-title">Redakcja i akredytacje</h2>
+          <ul class="footer-links">
+            <li><a href="/o-redakcji/">O redakcji</a></li>
+            <li><a href="/akredytacje/">Akredytacje i kontakt</a></li>
+            <li><a href="/polityka-prywatnosci/">Polityka prywatności</a></li>
+            <li><a href="/rss.xml">Kanał RSS</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer-title">Kontakt i social media</h2>
+          <ul class="footer-links">
+            <li>E-mail: <a href="mailto:redakcja.flashmedia@icloud.com">redakcja.flashmedia@icloud.com</a></li>
+            <li>Instagram: <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">@flashmedia.pl</a></li>
+            <li>Lokalizacja: Polska</li>
+            <li><a href="/admin/">Logowanie administratora</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Flash Media. Wszystkie prawa zastrzeżone.</span>
+        <span>Portal informacyjny i fotorelacje medialne</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/app.js" defer></script>
+</body>
+</html>

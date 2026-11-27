@@ -1,8 +1,8 @@
 backend:
   name: github
-  repo: MaciejMajtczak/flash-media
+  repo: Redakcja-FlashMedia/flash-media
   branch: main
-  base_url: https://sveltia-cms-auth.YOUR_SUBDOMAIN.workers.dev
+  base_url: https://flash-media-auth.redakcja-flashmedia.workers.dev
 
 media_folder: "static/assets/uploads"
 public_folder: "/assets/uploads"
@@ -29,7 +29,10 @@ collections:
         options:
           - "Sport Polska"
           - "Sport Świat"
-          - "Koncerty i Wydarzenia"
+          - "Łódź"
+          - "Polska"
+          - "Gwiazdy"
+          - "Programy TV"
           - "Wydarzenia"
           - "Relacje na żywo"
         default: "Sport Polska"

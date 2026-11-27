@@ -29,7 +29,10 @@ collections:
         options:
           - "Sport Polska"
           - "Sport Świat"
-          - "Koncerty i Wydarzenia"
+          - "Łódź"
+          - "Polska"
+          - "Gwiazdy"
+          - "Programy TV"
           - "Wydarzenia"
           - "Relacje na żywo"
         default: "Sport Polska"

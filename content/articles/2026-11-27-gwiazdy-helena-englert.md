@@ -6,7 +6,7 @@ author: Redakcja Flash Media
 featured: false
 draft: false
 cover: /assets/covers/cover-gwiazdy.jpg
-coverAlt: Grafika działu Gwiazdy — Flash Media
+coverAlt: Helena Englert (Wikimedia Commons, 2026)
 excerpt: Helena Englert dokonała czegoś, co po raz pierwszy w historii wywołało duże poruszenie w show-biznesie.
 instagramCaption: Helena Englert — co się wydarzyło?
 ---

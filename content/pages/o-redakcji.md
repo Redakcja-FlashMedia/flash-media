@@ -17,5 +17,3 @@ Naszym celem jest szybkie, rzetelne i przystępne relacjonowanie wydarzeń zaró
 ## Standardy redakcyjne
 
 Publikujemy materiały przygotowywane na podstawie bezpośredniej obecności na wydarzeniach, oficjalnych komunikatów organizatorów, klubów i agencji koncertowych. Każda publikacja zawiera wyraźne oznaczenie kategorii, daty oraz autorstwa.
-
-*Uwaga organizacyjna: przed wysyłką pierwszych wniosków o akredytacje zaktualizuj w panelu `/admin` oficjalny adres e-mail redakcji oraz link do profilu na Instagramie.*

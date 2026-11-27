@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1200" y2="675" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="55%" stop-color="#1E1B4B"/>
+      <stop offset="100%" stop-color="#881337"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#g1)"/>
+  <circle cx="960" cy="180" r="240" fill="#E11D48" fill-opacity="0.22"/>
+  <circle cx="240" cy="520" r="200" fill="#38BDF8" fill-opacity="0.14"/>
+  <path d="M770 150L650 315H740L710 475L850 290H760L770 150Z" fill="#FB7185" fill-opacity="0.28"/>
+  <rect x="88" y="160" width="170" height="40" rx="20" fill="#E11D48"/>
+  <text x="173" y="187" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="18" font-weight="800" letter-spacing="1.2">START PORTALU</text>
+  <text x="88" y="295" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="68" font-weight="900">FLASH MEDIA</text>
+  <text x="88" y="365" fill="#E2E8F0" font-family="system-ui, sans-serif" font-size="32" font-weight="500">Sport z Polski i świata • Koncerty • Relacje na żywo</text>
+  <text x="88" y="530" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="24" font-weight="600">Portal informacyjny i relacje w mediach społecznościowych</text>
+</svg>

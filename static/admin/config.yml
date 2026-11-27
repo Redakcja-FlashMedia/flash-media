@@ -1,0 +1,86 @@
+backend:
+  name: github
+  repo: MaciejMajtczak/flash-media
+  branch: main
+  base_url: https://sveltia-cms-auth.YOUR_SUBDOMAIN.workers.dev
+
+media_folder: "static/assets/uploads"
+public_folder: "/assets/uploads"
+
+slug:
+  encoding: "ascii"
+  clean_accents: true
+  sanitize_replacement: "-"
+
+collections:
+  - name: "articles"
+    label: "Artykuły i newsy"
+    label_singular: "Artykuł"
+    folder: "content/articles"
+    create: true
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    summary: "{{title}} — {{category}}"
+    fields:
+      - { label: "Tytuł artykułu", name: "title", widget: "string" }
+      - { label: "Data publikacji", name: "date", widget: "datetime" }
+      - label: "Kategoria"
+        name: "category"
+        widget: "select"
+        options:
+          - "Sport Polska"
+          - "Sport Świat"
+          - "Koncerty i Wydarzenia"
+          - "Wydarzenia"
+          - "Relacje na żywo"
+        default: "Sport Polska"
+      - { label: "Autor", name: "author", widget: "string", default: "Redakcja Flash Media" }
+      - { label: "Wyróżniony news na głównej", name: "featured", widget: "boolean", default: false }
+      - { label: "Szkic (ukryty przed publikacją)", name: "draft", widget: "boolean", default: false }
+      - { label: "Zdjęcie główne", name: "cover", widget: "image", required: false }
+      - { label: "Opis / źródło zdjęcia", name: "coverAlt", widget: "string", required: false }
+      - { label: "Krótki wstęp (lead)", name: "excerpt", widget: "text" }
+      - { label: "Notatka lub link na Instagram", name: "instagramCaption", widget: "string", required: false }
+      - { label: "Treść artykułu", name: "body", widget: "markdown" }
+
+  - name: "pages"
+    label: "Podstrony stałe"
+    files:
+      - label: "O redakcji"
+        name: "o_redakcji"
+        file: "content/pages/o-redakcji.md"
+        fields:
+          - { label: "Tytuł strony", name: "title", widget: "string" }
+          - { label: "Opis SEO", name: "description", widget: "text" }
+          - { label: "Treść", name: "body", widget: "markdown" }
+      - label: "Akredytacje i kontakt"
+        name: "akredytacje"
+        file: "content/pages/akredytacje.md"
+        fields:
+          - { label: "Tytuł strony", name: "title", widget: "string" }
+          - { label: "Opis SEO", name: "description", widget: "text" }
+          - { label: "Treść", name: "body", widget: "markdown" }
+      - label: "Polityka prywatności"
+        name: "polityka_prywatnosci"
+        file: "content/pages/polityka-prywatnosci.md"
+        fields:
+          - { label: "Tytuł strony", name: "title", widget: "string" }
+          - { label: "Opis SEO", name: "description", widget: "text" }
+          - { label: "Treść", name: "body", widget: "markdown" }
+
+  - name: "settings"
+    label: "Ustawienia portalu i Instagrama"
+    files:
+      - label: "Dane redakcji i social media"
+        name: "site_settings"
+        file: "content/settings.json"
+        format: "json"
+        fields:
+          - { label: "Nazwa portalu", name: "siteName", widget: "string" }
+          - { label: "Hasło pod logo", name: "tagline", widget: "string" }
+          - { label: "Główny adres URL strony", name: "siteUrl", widget: "string" }
+          - { label: "E-mail redakcyjny (do akredytacji)", name: "email", widget: "string" }
+          - { label: "Miasto / kraj", name: "city", widget: "string" }
+          - { label: "Nazwa konta Instagram (np. @flashmedia.pl)", name: "instagramHandle", widget: "string" }
+          - { label: "Pełny link do Instagrama", name: "instagramUrl", widget: "string" }
+          - { label: "Opis redakcji w stopce", name: "editorialLead", widget: "text" }
+          - { label: "Komunikat w sekcji akredytacji", name: "accreditationNote", widget: "text" }

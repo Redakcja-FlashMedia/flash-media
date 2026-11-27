@@ -6,7 +6,7 @@ author: Redakcja Flash Media
 featured: false
 draft: false
 cover: /assets/covers/cover-skoki.jpg
-coverAlt: Grafika działu Sport Polska — Flash Media
+coverAlt: Kamil Stoch podczas konkursu Pucharu Świata w Zakopanie (Wikimedia Commons)
 excerpt: Polscy skoczkowie nie zachwycili w Lillehammer. Najlepszy z nich zdobył punkty, ale daleko mu było do czołówki.
 instagramCaption: Skoki w Lillehammer — trudny weekend dla Polaków
 ---

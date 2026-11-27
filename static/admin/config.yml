@@ -34,7 +34,7 @@ collections:
           - "Programy TV"
           - "Wydarzenia"
           - "Relacje na żywo"
-        default: "Sport Polska"
+        default: "Sport"
       - { label: "Autor", name: "author", widget: "string", default: "Redakcja Flash Media" }
       - { label: "Wyróżniony news na głównej", name: "featured", widget: "boolean", default: false }
       - { label: "Szkic (ukryty przed publikacją)", name: "draft", widget: "boolean", default: false }

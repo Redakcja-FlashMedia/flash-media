@@ -5,7 +5,7 @@ category: Kraj
 author: Redakcja Flash Media
 featured: false
 draft: false
-cover: /assets/covers/cover-kraj.svg
+cover: /assets/covers/cover-kraj.jpg
 coverAlt: Grafika działu Łódź — Flash Media
 excerpt: Powstaje nowa trasa rowerowa łącząca Łódź z Mazowszem. Inwestycja obejmie 11 gmin i 70 km dróg.
 instagramCaption: 70 km nowej trasy rowerowej z Łodzi

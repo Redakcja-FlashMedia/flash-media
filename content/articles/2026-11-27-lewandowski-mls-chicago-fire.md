@@ -5,7 +5,7 @@ category: Sport
 author: Redakcja Flash Media
 featured: false
 draft: false
-cover: /assets/covers/cover-sport.svg
+cover: /assets/covers/cover-sport.jpg
 coverAlt: Grafika działu Sport Polska — Flash Media
 excerpt: Robert Lewandowski walczy o mistrzostwo MLS z Chicago Fire. Sprawdź, gdzie i o której oglądać mecz z Charlotte FC.
 instagramCaption: Lewandowski w MLS — czy to będzie mistrzostwo?

@@ -5,7 +5,7 @@ category: Sport
 author: Redakcja Flash Media
 featured: false
 draft: false
-cover: /assets/covers/cover-sport.svg
+cover: /assets/covers/cover-sport.jpg
 coverAlt: Grafika działu Sport Polska — Flash Media
 excerpt: Polscy skoczkowie nie zachwycili w Lillehammer. Najlepszy z nich zdobył punkty, ale daleko mu było do czołówki.
 instagramCaption: Skoki w Lillehammer — trudny weekend dla Polaków

@@ -5,7 +5,7 @@ category: Kraj
 author: Redakcja Flash Media
 featured: false
 draft: false
-cover: /assets/covers/cover-kraj.svg
+cover: /assets/covers/cover-kraj.jpg
 coverAlt: Grafika działu Łódź — Flash Media
 excerpt: Zespół szpitala im. Kopernika w Łodzi przeprowadził nowatorski zabieg kręgosłupa — pierwszy taki w Polsce.
 instagramCaption: Przełomowy zabieg w łódzkim Koperniku

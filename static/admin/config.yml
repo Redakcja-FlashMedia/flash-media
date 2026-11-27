@@ -2,7 +2,7 @@ backend:
   name: github
   repo: Redakcja-FlashMedia/flash-media
   branch: main
-  base_url: https://sveltia-cms-auth.YOUR_SUBDOMAIN.workers.dev
+  base_url: https://flash-media-auth.redakcja-flashmedia.workers.dev
 
 media_folder: "static/assets/uploads"
 public_folder: "/assets/uploads"

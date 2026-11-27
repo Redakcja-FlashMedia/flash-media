@@ -50,4 +50,4 @@ description: "Krótkie quizy sportowe, o Łodzi i wydarzeniach. Nowe quizy dodaj
 })();
 </script>
 
-<p class="quiz-note">Masz pomysł na quiz? Napisz do redakcji: <a href="mailto:flashmedia@flashmedia.example">redakcja</a>.</p>
+<p class="quiz-note">Masz pomysł na quiz? Napisz do redakcji: <a href="mailto:redakcja.flashmedia@icloud.com">redakcja.flashmedia@icloud.com</a>.</p>

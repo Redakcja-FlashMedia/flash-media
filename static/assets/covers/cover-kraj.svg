@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <linearGradient id="gk" x1="0" y1="0" x2="1200" y2="675" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1e3a8a"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#gk)"/>
+  <circle cx="900" cy="300" r="180" fill="#ffffff" opacity="0.12"/>
+  <circle cx="900" cy="300" r="120" fill="#ffffff" opacity="0.18"/>
+  <text x="80" y="360" font-family="system-ui, sans-serif" font-size="96" font-weight="800" fill="#ffffff">KRAJ</text>
+  <text x="80" y="430" font-family="system-ui, sans-serif" font-size="34" fill="#bfdbfe">Najważniejsze wydarzenia z Polski</text>
+  <text x="80" y="600" font-family="system-ui, sans-serif" font-size="26" fill="#93c5fd">Flash Media</text>
+</svg>

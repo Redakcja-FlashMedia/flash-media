@@ -14,12 +14,76 @@
         <description>Uruchamiamy nowy serwis informacyjny: sport z Polski i świata, wiadomości z Łodzi i kraju, życie gwiazd, programy TV, pogoda i quizy.</description>
       </item>
 <item>
-        <title>[Przykładowy szablon] Sport Polska: jak przygotować zapowiedź meczu lub relację ze stadionu</title>
-        <link>https://flash-media.pages.dev/artykuly/szablon-relacji-sport-polska/</link>
-        <guid>https://flash-media.pages.dev/artykuly/szablon-relacji-sport-polska/</guid>
-        <pubDate>Thu, 26 Nov 2026 15:30:00 GMT</pubDate>
+        <title>„Gliniarze” — odcinek 1275: Dziecko Natalii uprowadzone</title>
+        <link>https://flash-media.pages.dev/artykuly/programy-tv-gliniarze/</link>
+        <guid>https://flash-media.pages.dev/artykuly/programy-tv-gliniarze/</guid>
+        <pubDate>Fri, 27 Nov 2026 07:30:00 GMT</pubDate>
+        <category>Programy TV</category>
+        <description>W nowym odcinku serialu „Gliniarze” dziecko Natalii zostaje uprowadzone. Co wydarzy się dalej?</description>
+      </item>
+<item>
+        <title>Helena Englert „rozwaliła system”. Pierwszy raz w historii</title>
+        <link>https://flash-media.pages.dev/artykuly/gwiazdy-helena-englert/</link>
+        <guid>https://flash-media.pages.dev/artykuly/gwiazdy-helena-englert/</guid>
+        <pubDate>Fri, 27 Nov 2026 07:20:00 GMT</pubDate>
+        <category>Życie gwiazd</category>
+        <description>Helena Englert dokonała czegoś, co po raz pierwszy w historii wywołało duże poruszenie w show-biznesie.</description>
+      </item>
+<item>
+        <title>Polska ostrzega Ukrainę ws. drogi do UE</title>
+        <link>https://flash-media.pages.dev/artykuly/polska-ukraina-droga-ue/</link>
+        <guid>https://flash-media.pages.dev/artykuly/polska-ukraina-droga-ue/</guid>
+        <pubDate>Fri, 27 Nov 2026 07:10:00 GMT</pubDate>
+        <category>Kraj</category>
+        <description>Polska zwróciła się do Ukrainy z ostrzeżeniem dotyczącym warunków procesu akcesyjnego do Unii Europejskiej.</description>
+      </item>
+<item>
+        <title>Inflacja w Polsce niższa od prognoz. GUS podał nowe dane</title>
+        <link>https://flash-media.pages.dev/artykuly/polska-inflacja-gus/</link>
+        <guid>https://flash-media.pages.dev/artykuly/polska-inflacja-gus/</guid>
+        <pubDate>Fri, 27 Nov 2026 07:00:00 GMT</pubDate>
+        <category>Kraj</category>
+        <description>Główny Urząd Statystyczny poinformował, że inflacja w Polsce okazała się niższa od oczekiwań analityków.</description>
+      </item>
+<item>
+        <title>Lekarze z Kopernika wykonali nowatorski zabieg kręgosłupa jako pierwsi w Polsce</title>
+        <link>https://flash-media.pages.dev/artykuly/lodz-szpital-kopernika-zabieg/</link>
+        <guid>https://flash-media.pages.dev/artykuly/lodz-szpital-kopernika-zabieg/</guid>
+        <pubDate>Fri, 27 Nov 2026 06:50:00 GMT</pubDate>
+        <category>Kraj</category>
+        <description>Zespół szpitala im. Kopernika w Łodzi przeprowadził nowatorski zabieg kręgosłupa — pierwszy taki w Polsce.</description>
+      </item>
+<item>
+        <title>Nowa droga rowerowa z Łodzi na Mazowsze. Aż 70 km przez 11 gmin</title>
+        <link>https://flash-media.pages.dev/artykuly/lodz-droga-rowerowa/</link>
+        <guid>https://flash-media.pages.dev/artykuly/lodz-droga-rowerowa/</guid>
+        <pubDate>Fri, 27 Nov 2026 06:40:00 GMT</pubDate>
+        <category>Kraj</category>
+        <description>Powstaje nowa trasa rowerowa łącząca Łódź z Mazowszem. Inwestycja obejmie 11 gmin i 70 km dróg.</description>
+      </item>
+<item>
+        <title>Mistrzostwa świata powiększone. FIFA podjęła decyzję ws. mundialu</title>
+        <link>https://flash-media.pages.dev/artykuly/fifa-mundial-powiekszony/</link>
+        <guid>https://flash-media.pages.dev/artykuly/fifa-mundial-powiekszony/</guid>
+        <pubDate>Fri, 27 Nov 2026 06:30:00 GMT</pubDate>
         <category>Sport</category>
-        <description>Przykładowy artykuł demonstracyjny pokazujący układ newsa sportowego. Zastąp go własną relacją w panelu administratora przed wysyłką wniosków o akredytacje.</description>
+        <description>FIFA ogłosiła decyzję o powiększeniu mistrzostw świata. Wiemy, kto będzie gospodarzem kolejnego turnieju.</description>
+      </item>
+<item>
+        <title>Polscy skoczkowie słabi w Lillehammer. Tomasiak bez błysku, ale z punktami</title>
+        <link>https://flash-media.pages.dev/artykuly/skoki-lillehammer-polacy/</link>
+        <guid>https://flash-media.pages.dev/artykuly/skoki-lillehammer-polacy/</guid>
+        <pubDate>Fri, 27 Nov 2026 06:20:00 GMT</pubDate>
+        <category>Sport</category>
+        <description>Polscy skoczkowie nie zachwycili w Lillehammer. Najlepszy z nich zdobył punkty, ale daleko mu było do czołówki.</description>
+      </item>
+<item>
+        <title>Lewandowski rusza po mistrzostwo MLS. Chicago Fire gra z Charlotte FC</title>
+        <link>https://flash-media.pages.dev/artykuly/lewandowski-mls-chicago-fire/</link>
+        <guid>https://flash-media.pages.dev/artykuly/lewandowski-mls-chicago-fire/</guid>
+        <pubDate>Fri, 27 Nov 2026 06:10:00 GMT</pubDate>
+        <category>Sport</category>
+        <description>Robert Lewandowski walczy o mistrzostwo MLS z Chicago Fire. Sprawdź, gdzie i o której oglądać mecz z Charlotte FC.</description>
       </item>
   </channel>
 </rss>

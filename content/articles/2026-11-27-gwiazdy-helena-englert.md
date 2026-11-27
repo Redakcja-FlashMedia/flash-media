@@ -5,7 +5,7 @@ category: Życie gwiazd
 author: Redakcja Flash Media
 featured: false
 draft: false
-cover: /assets/covers/cover-welcome.svg
+cover: /assets/covers/cover-gwiazdy.svg
 coverAlt: Grafika działu Gwiazdy — Flash Media
 excerpt: Helena Englert dokonała czegoś, co po raz pierwszy w historii wywołało duże poruszenie w show-biznesie.
 instagramCaption: Helena Englert — co się wydarzyło?

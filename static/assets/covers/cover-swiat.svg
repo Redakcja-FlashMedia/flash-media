@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <linearGradient id="gw" x1="0" y1="0" x2="1200" y2="675" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#334155"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#gw)"/>
+  <circle cx="920" cy="320" r="200" fill="#38bdf8" opacity="0.2"/>
+  <circle cx="920" cy="320" r="140" fill="#38bdf8" opacity="0.25"/>
+  <circle cx="920" cy="320" r="60" fill="#facc15" opacity="0.6"/>
+  <text x="80" y="360" font-family="system-ui, sans-serif" font-size="96" font-weight="800" fill="#ffffff">ŚWIAT</text>
+  <text x="80" y="430" font-family="system-ui, sans-serif" font-size="34" fill="#cbd5e1">Wiadomości ze świata</text>
+  <text x="80" y="600" font-family="system-ui, sans-serif" font-size="26" fill="#94a3b8">Flash Media</text>
+</svg>

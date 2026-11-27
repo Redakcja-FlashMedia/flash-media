@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <linearGradient id="gg" x1="0" y1="0" x2="1200" y2="675" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7c3aed"/>
+      <stop offset="100%" stop-color="#ec4899"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#gg)"/>
+  <polygon points="920,180 960,280 1070,290 985,360 1010,470 920,410 830,470 855,360 770,290 880,280" fill="#fde047" opacity="0.85"/>
+  <text x="80" y="360" font-family="system-ui, sans-serif" font-size="84" font-weight="800" fill="#ffffff">ŻYCIE GWIAZD</text>
+  <text x="80" y="430" font-family="system-ui, sans-serif" font-size="34" fill="#f5d0fe">Show-biznes i gwiazdy</text>
+  <text x="80" y="600" font-family="system-ui, sans-serif" font-size="26" fill="#e9d5ff">Flash Media</text>
+</svg>

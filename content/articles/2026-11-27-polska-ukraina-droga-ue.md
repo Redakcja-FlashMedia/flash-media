@@ -5,7 +5,7 @@ category: Kraj
 author: Redakcja Flash Media
 featured: false
 draft: false
-cover: /assets/covers/cover-welcome.svg
+cover: /assets/covers/cover-kraj.svg
 coverAlt: Grafika działu Polska — Flash Media
 excerpt: Polska zwróciła się do Ukrainy z ostrzeżeniem dotyczącym warunków procesu akcesyjnego do Unii Europejskiej.
 instagramCaption: Polska — Ukraina — UE

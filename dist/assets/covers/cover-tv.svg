@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <linearGradient id="gt" x1="0" y1="0" x2="1200" y2="675" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7f1d1d"/>
+      <stop offset="100%" stop-color="#dc2626"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#gt)"/>
+  <rect x="780" y="200" width="300" height="200" rx="20" fill="#ffffff" opacity="0.15"/>
+  <rect x="800" y="220" width="260" height="160" rx="10" fill="#ffffff" opacity="0.25"/>
+  <text x="80" y="360" font-family="system-ui, sans-serif" font-size="96" font-weight="800" fill="#ffffff">PROGRAMY TV</text>
+  <text x="80" y="430" font-family="system-ui, sans-serif" font-size="34" fill="#fecaca">Nowości z telewizji</text>
+  <text x="80" y="600" font-family="system-ui, sans-serif" font-size="26" fill="#fca5a5">Flash Media</text>
+</svg>

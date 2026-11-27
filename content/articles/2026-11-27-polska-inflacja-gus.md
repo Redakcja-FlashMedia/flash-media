@@ -5,7 +5,7 @@ category: Kraj
 author: Redakcja Flash Media
 featured: false
 draft: false
-cover: /assets/covers/cover-welcome.svg
+cover: /assets/covers/cover-kraj.svg
 coverAlt: Grafika działu Polska — Flash Media
 excerpt: Główny Urząd Statystyczny poinformował, że inflacja w Polsce okazała się niższa od oczekiwań analityków.
 instagramCaption: Inflacja niższa od prognoz

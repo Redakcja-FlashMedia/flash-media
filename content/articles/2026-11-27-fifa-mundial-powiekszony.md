@@ -5,7 +5,7 @@ category: Sport
 author: Redakcja Flash Media
 featured: false
 draft: false
-cover: /assets/covers/cover-sport.jpg
+cover: /assets/covers/cover-fifa.jpg
 coverAlt: Grafika działu Sport Świat — Flash Media
 excerpt: FIFA ogłosiła decyzję o powiększeniu mistrzostw świata. Wiemy, kto będzie gospodarzem kolejnego turnieju.
 instagramCaption: Mundial powiększony — co to oznacza?

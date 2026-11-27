@@ -14,5 +14,3 @@ instagramCaption: Polska — Ukraina — UE
 Według doniesień medialnych, Polska wystosowała ostrzeżenie wobec Ukrainy w kontekście procesu akcesyjnego do Unii Europejskiej. Temat dotyczy warunków i tempa negocjacji.
 
 Sprawa ma charakter dyplomatyczny i jest śledzona przez media krajowe i międzynarodowe. Szczegóły publikowane są przez resorty spraw zagranicznych obu państw.
-
-_Źródło:_ _[media](https://wydarzenia.interia.pl)_

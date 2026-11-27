@@ -6,7 +6,7 @@ author: Redakcja Flash Media
 featured: false
 draft: false
 cover: /assets/covers/cover-gwiazdy.jpg
-coverAlt: Helena Englert (Wikimedia Commons, 2026)
+coverAlt: Helena Englert czyta fragmenty Ksiąg Jakubowych, Festiwal Góry Literatury 2024 (Wikimedia Commons)
 excerpt: Helena Englert dokonała czegoś, co po raz pierwszy w historii wywołało duże poruszenie w show-biznesie.
 instagramCaption: Helena Englert — co się wydarzyło?
 ---
@@ -14,5 +14,3 @@ instagramCaption: Helena Englert — co się wydarzyło?
 Helena Englert, znana z ról aktorskich i obecności w mediach, zwróciła na siebie uwagę nietypową sytuacją opisywaną jako „rozwaliła system”. Według relacji mediów, jest to pierwszy taki przypadek w historii.
 
 Temat wywołał dyskusję w mediach społecznościowych. Szczegóły i kontekst publikowane są przez portale rozrywkowe.
-
-_Źródło:_ _[Polsat News](https://www.polsatnews.pl)_

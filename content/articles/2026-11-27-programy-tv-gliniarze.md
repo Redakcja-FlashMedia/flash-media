@@ -6,7 +6,7 @@ author: Redakcja Flash Media
 featured: false
 draft: false
 cover: /assets/covers/cover-tv.jpg
-coverAlt: Grafika działu Programy TV — Flash Media
+coverAlt: Studio Polsat News (Wikimedia Commons)
 excerpt: W nowym odcinku serialu „Gliniarze” dziecko Natalii zostaje uprowadzone. Co wydarzy się dalej?
 instagramCaption: Gliniarze odc. 1275
 ---

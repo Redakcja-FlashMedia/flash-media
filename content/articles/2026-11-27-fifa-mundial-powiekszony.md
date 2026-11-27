@@ -1,7 +1,7 @@
 ---
 title: "Mistrzostwa świata powiększone. FIFA podjęła decyzję ws. mundialu"
 date: "2026-11-27T07:30:00+01:00"
-category: "Sport Świat"
+category: "Sport"
 author: "Redakcja Flash Media"
 featured: false
 draft: true

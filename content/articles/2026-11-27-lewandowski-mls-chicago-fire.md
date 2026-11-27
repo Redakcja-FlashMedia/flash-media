@@ -1,7 +1,7 @@
 ---
 title: "Lewandowski rusza po mistrzostwo MLS. Chicago Fire gra z Charlotte FC"
 date: "2026-11-27T07:10:00+01:00"
-category: "Sport Polska"
+category: "Sport"
 author: "Redakcja Flash Media"
 featured: false
 draft: true

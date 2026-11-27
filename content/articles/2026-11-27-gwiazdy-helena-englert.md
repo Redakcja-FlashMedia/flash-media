@@ -1,7 +1,7 @@
 ---
 title: "Helena Englert „rozwaliła system”. Pierwszy raz w historii"
 date: "2026-11-27T08:20:00+01:00"
-category: "Gwiazdy"
+category: "Życie gwiazd"
 author: "Redakcja Flash Media"
 featured: false
 draft: true

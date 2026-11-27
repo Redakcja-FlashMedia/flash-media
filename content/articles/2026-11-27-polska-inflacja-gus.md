@@ -1,7 +1,7 @@
 ---
 title: "Inflacja w Polsce niższa od prognoz. GUS podał nowe dane"
 date: "2026-11-27T08:00:00+01:00"
-category: "Polska"
+category: "Kraj"
 author: "Redakcja Flash Media"
 featured: false
 draft: true

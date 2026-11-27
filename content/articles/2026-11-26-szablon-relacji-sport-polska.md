@@ -1,7 +1,7 @@
 ---
 title: "[Przykładowy szablon] Sport Polska: jak przygotować zapowiedź meczu lub relację ze stadionu"
 date: "2026-11-26T16:30:00+01:00"
-category: "Sport Polska"
+category: "Sport"
 author: "Redakcja Flash Media"
 featured: false
 draft: false

@@ -7,11 +7,10 @@ const STATIC_DIR = path.join(ROOT, "static");
 const DIST_DIR = path.join(ROOT, "dist");
 
 const CATEGORIES = [
-  "Sport Polska",
-  "Sport Świat",
-  "Łódź",
-  "Polska",
-  "Gwiazdy",
+  "Sport",
+  "Kraj",
+  "Świat",
+  "Życie gwiazd",
   "Programy TV",
   "Wydarzenia",
   "Relacje na żywo"
@@ -282,11 +281,10 @@ function renderLayout({ settings, title, description, currentPath, ogImage, ogTy
 
   const navItems = [
     { label: "Start", href: "/" },
-    { label: "Sport Polska", href: "/kategoria/sport-polska/" },
-    { label: "Sport Świat", href: "/kategoria/sport-swiat/" },
-    { label: "Łódź", href: "/kategoria/lodz/" },
-    { label: "Polska", href: "/kategoria/polska/" },
-    { label: "Gwiazdy", href: "/kategoria/gwiazdy/" },
+    { label: "Sport", href: "/kategoria/sport/" },
+    { label: "Kraj", href: "/kategoria/kraj/" },
+    { label: "Świat", href: "/kategoria/swiat/" },
+    { label: "Życie gwiazd", href: "/kategoria/zycie-gwiazd/" },
     { label: "Programy TV", href: "/kategoria/programy-tv/" },
     { label: "Pogoda", href: "/pogoda/" },
     { label: "Quizy", href: "/quizy/" },
@@ -338,7 +336,7 @@ function renderLayout({ settings, title, description, currentPath, ogImage, ogTy
     <div class="container header-main">
       <a class="brand" href="/" aria-label="${escapeHtml(settings.siteName)} — strona główna">
         <img class="brand-logo" src="/assets/logo.svg" alt="${escapeHtml(settings.siteName)}" width="180" height="36" />
-        <span class="brand-tagline">Sport &bull; Łódź &bull; Polska &bull; Gwiazdy</span>
+        <span class="brand-tagline">Sport &bull; Kraj &bull; Świat &bull; Gwiazdy</span>
       </a>
       <div class="header-actions">
         <a class="btn btn-outline-light" href="${escapeHtml(safeUrl(settings.instagramUrl))}" target="_blank" rel="noopener noreferrer">Instagram</a>
@@ -369,11 +367,10 @@ function renderLayout({ settings, title, description, currentPath, ogImage, ogTy
         <div>
           <h2 class="footer-title">Działy</h2>
           <ul class="footer-links">
-            <li><a href="/kategoria/sport-polska/">Sport Polska</a></li>
-            <li><a href="/kategoria/sport-swiat/">Sport Świat</a></li>
-            <li><a href="/kategoria/lodz/">Łódź</a></li>
-            <li><a href="/kategoria/polska/">Polska</a></li>
-            <li><a href="/kategoria/gwiazdy/">Gwiazdy</a></li>
+            <li><a href="/kategoria/sport/">Sport</a></li>
+            <li><a href="/kategoria/kraj/">Kraj</a></li>
+            <li><a href="/kategoria/swiat/">Świat</a></li>
+            <li><a href="/kategoria/zycie-gwiazd/">Życie gwiazd</a></li>
             <li><a href="/kategoria/programy-tv/">Programy TV</a></li>
             <li><a href="/kategoria/relacje-na-zywo/">Relacje na żywo</a></li>
             <li><a href="/pogoda/">Pogoda</a></li>

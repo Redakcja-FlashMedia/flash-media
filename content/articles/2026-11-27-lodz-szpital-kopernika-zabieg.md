@@ -1,7 +1,7 @@
 ---
 title: "Lekarze z Kopernika wykonali nowatorski zabieg kręgosłupa jako pierwsi w Polsce"
 date: "2026-11-27T07:50:00+01:00"
-category: "Łódź"
+category: "Kraj"
 author: "Redakcja Flash Media"
 featured: false
 draft: true

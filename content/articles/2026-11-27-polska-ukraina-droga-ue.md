@@ -1,7 +1,7 @@
 ---
 title: "Polska ostrzega Ukrainę ws. drogi do UE"
 date: "2026-11-27T08:10:00+01:00"
-category: "Polska"
+category: "Kraj"
 author: "Redakcja Flash Media"
 featured: false
 draft: true

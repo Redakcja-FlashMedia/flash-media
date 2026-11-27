@@ -17,15 +17,14 @@ Witamy na nowej stronie **Flash Media** — miejscu stworzonym z myślą o szybk
 
 Portal podzielony jest na przejrzyste działy tematyczne, dzięki którym od razu dotrzesz do najważniejszych wiadomości:
 
-- **Sport Polska** — wydarzenia ligowe, reprezentacyjne, lokalne turnieje i puchary.
-- **Sport Świat** — najciekawsze rozgrywki międzynarodowe i głośne występy zawodników na świecie.
-- **Łódź** — wiadomości z miasta i regionu.
-- **Polska** — najważniejsze wydarzenia z kraju.
-- **Gwiazdy** — nowości z życia gwiazd i show-biznesu.
+- **Sport** — wydarzenia ligowe, reprezentacyjne i międzynarodowe.
+- **Kraj** — najważniejsze wydarzenia z Polski.
+- **Świat** — wiadomości ze świata.
+- **Życie gwiazd** — nowości z życia gwiazd i show-biznesu.
 - **Programy TV** — nowości z programów telewizyjnych.
 - **Relacje na żywo** — relacje z wydarzeń na bieżąco.
-- **Pogoda** — aktualna pogoda dla Łodzi i Polski.
-- **Quizy** — krótkie quizy ze sportu i Łodzi.
+- **Pogoda** — aktualna pogoda dla Polski.
+- **Quizy** — krótkie quizy ze sportu i Polski.
 
 ## Portal połączony z Instagramem
 

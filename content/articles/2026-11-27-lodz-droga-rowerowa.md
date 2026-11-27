@@ -1,7 +1,7 @@
 ---
 title: "Nowa droga rowerowa z Łodzi na Mazowsze. Aż 70 km przez 11 gmin"
 date: "2026-11-27T07:40:00+01:00"
-category: "Łódź"
+category: "Kraj"
 author: "Redakcja Flash Media"
 featured: false
 draft: true

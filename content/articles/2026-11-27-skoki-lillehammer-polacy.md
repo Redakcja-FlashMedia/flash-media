@@ -1,7 +1,7 @@
 ---
 title: "Polscy skoczkowie słabi w Lillehammer. Tomasiak bez błysku, ale z punktami"
 date: "2026-11-27T07:20:00+01:00"
-category: "Sport Polska"
+category: "Sport"
 author: "Redakcja Flash Media"
 featured: false
 draft: true

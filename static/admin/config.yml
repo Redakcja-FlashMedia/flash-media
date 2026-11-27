@@ -86,3 +86,4 @@ collections:
           - { label: "Pełny link do Instagrama", name: "instagramUrl", widget: "string" }
           - { label: "Opis redakcji w stopce", name: "editorialLead", widget: "text" }
           - { label: "Komunikat w sekcji akredytacji", name: "accreditationNote", widget: "text" }
+          - { label: "Token Cloudflare Web Analytics (opcjonalnie)", name: "cloudflareAnalyticsToken", widget: "string", required: false }

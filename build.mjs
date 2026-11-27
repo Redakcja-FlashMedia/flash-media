@@ -316,6 +316,7 @@ function renderLayout({ settings, title, description, currentPath, ogImage, ogTy
   <meta property="og:url" content="${escapeHtml(canonical)}" />
   <meta property="og:image" content="${escapeHtml(ogImgAbs)}" />
   <link rel="stylesheet" href="/assets/style.css" />
+  ${settings.cloudflareAnalyticsToken ? `<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "${escapeHtml(settings.cloudflareAnalyticsToken)}"}'></script>` : ""}
 </head>
 <body>
   <div class="top-strip">

@@ -267,7 +267,7 @@ function readPages() {
       url: `/${slug}/`,
       title: String(data.title || slug),
       description: String(data.description || ""),
-      html: renderMarkdown(body)
+      html: String(data.format || "").toLowerCase() === "html" ? body : renderMarkdown(body)
     };
   }
   return pages;

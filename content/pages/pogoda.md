@@ -1,6 +1,7 @@
 ---
 title: "Pogoda — Łódź i Polska"
 description: "Aktualna pogoda i prognoza dla Łodzi i wybranych miast w Polsce. Dane z otwartego serwisu meteorologicznego."
+format: html
 ---
 
 <div class="weather-box">

@@ -62,12 +62,62 @@
         </div>
         <h1 class="article-title">Pogoda — Łódź i Polska</h1>
         <p class="article-lead">Aktualna pogoda i prognoza dla Łodzi i wybranych miast w Polsce. Dane z otwartego serwisu meteorologicznego.</p>
-        <div class="prose"><p>&lt;div class=&quot;weather-box&quot;&gt; &lt;h2&gt;Aktualna pogoda&lt;/h2&gt; &lt;p class=&quot;weather-note&quot;&gt;Dane pobierane na żywo z &lt;a href=&quot;https://open-meteo.com&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Open-Meteo&lt;/a&gt;. Odśwież stronę, aby zaktualizować.&lt;/p&gt; &lt;div id=&quot;weather-grid&quot; class=&quot;weather-grid&quot;&gt;Ładowanie danych pogodowych…&lt;/div&gt; &lt;/div&gt;</p>
-<p>&lt;script&gt; (function () { const cities = [ { name: &quot;Łódź&quot;, lat: 51.7592, lon: 19.4560 }, { name: &quot;Warszawa&quot;, lat: 52.2297, lon: 21.0122 }, { name: &quot;Kraków&quot;, lat: 50.0647, lon: 19.9450 }, { name: &quot;Gdańsk&quot;, lat: 54.3520, lon: 18.6466 }, { name: &quot;Wrocław&quot;, lat: 51.1079, lon: 17.0385 } ];</p>
-<p>const codeMap = { 0: &quot;Bezchmurnie&quot;, 1: &quot;Głównie bezchmurnie&quot;, 2: &quot;Częściowe zachmurzenie&quot;, 3: &quot;Zachmurzenie całkowite&quot;, 45: &quot;Mgła&quot;, 48: &quot;Mgła z osadem&quot;, 51: &quot;Mżawka słaba&quot;, 53: &quot;Mżawka umiarkowana&quot;, 55: &quot;Mżawka gęsta&quot;, 61: &quot;Deszcz słaby&quot;, 63: &quot;Deszcz umiarkowany&quot;, 65: &quot;Deszcz silny&quot;, 71: &quot;Śnieg słaby&quot;, 73: &quot;Śnieg umiarkowany&quot;, 75: &quot;Śnieg silny&quot;, 80: &quot;Przelotne opady&quot;, 81: &quot;Przelotne opady umiarkowane&quot;, 82: &quot;Przelotne opady silne&quot;, 95: &quot;Burza&quot;, 96: &quot;Burza z gradem&quot;, 99: &quot;Burza z silnym gradem&quot; };</p>
-<p>function card(c, data) { const cur = data.current; const desc = codeMap[cur.weather_code] || &quot;—&quot;; const t = Math.round(cur.temperature_2m); const feels = Math.round(cur.apparent_temperature); const wind = Math.round(cur.wind_speed_10m); const hum = cur.relative_humidity_2m; return <code>&lt;article class=&quot;weather-card&quot;&gt; &lt;h3&gt;${c.name}&lt;/h3&gt; &lt;div class=&quot;weather-temp&quot;&gt;${t}°C&lt;/div&gt; &lt;div class=&quot;weather-desc&quot;&gt;${desc}&lt;/div&gt; &lt;ul class=&quot;weather-meta&quot;&gt; &lt;li&gt;Odczuwalna: ${feels}°C&lt;/li&gt; &lt;li&gt;Wiatr: ${wind} km/h&lt;/li&gt; &lt;li&gt;Wilgotność: ${hum}%&lt;/li&gt; &lt;/ul&gt; &lt;/article&gt;</code>; }</p>
-<p>const grid = document.getElementById(&quot;weather-grid&quot;); Promise.all(cities.map(c =&gt; fetch(<code>https://api.open-meteo.com/v1/forecast?latitude=${c.lat}&amp;longitude=${c.lon}&amp;current=temperature_2m,apparent_temperature,relative_humidity_2m,wind_speed_10m,weather_code&amp;timezone=Europe/Warsaw</code>) .then(r =&gt; r.json()).then(d =&gt; card(c, d)) )).then(cards =&gt; { grid.innerHTML = cards.join(&quot;&quot;); }).catch(() =&gt; { grid.innerHTML = &quot;&lt;p&gt;Nie udało się pobrać danych pogodowych. Spróbuj ponownie za chwilę.&lt;/p&gt;&quot;; }); })(); &lt;/script&gt;</p>
-<p>&lt;p class=&quot;weather-note&quot;&gt;Pełne prognozy i ostrzeżenia IMGW znajdziesz na &lt;a href=&quot;https://meteo.imgw.pl&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;meteo.imgw.pl&lt;/a&gt; oraz &lt;a href=&quot;https://www.meteo.pl&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;meteo.pl&lt;/a&gt;.&lt;/p&gt;</p></div>
+        <div class="prose"><div class="weather-box">
+  <h2>Aktualna pogoda</h2>
+  <p class="weather-note">Dane pobierane na żywo z <a href="https://open-meteo.com" target="_blank" rel="noopener">Open-Meteo</a>. Odśwież stronę, aby zaktualizować.</p>
+  <div id="weather-grid" class="weather-grid">Ładowanie danych pogodowych…</div>
+</div>
+
+<script>
+(function () {
+  const cities = [
+    { name: "Łódź", lat: 51.7592, lon: 19.4560 },
+    { name: "Warszawa", lat: 52.2297, lon: 21.0122 },
+    { name: "Kraków", lat: 50.0647, lon: 19.9450 },
+    { name: "Gdańsk", lat: 54.3520, lon: 18.6466 },
+    { name: "Wrocław", lat: 51.1079, lon: 17.0385 }
+  ];
+
+  const codeMap = {
+    0: "Bezchmurnie", 1: "Głównie bezchmurnie", 2: "Częściowe zachmurzenie", 3: "Zachmurzenie całkowite",
+    45: "Mgła", 48: "Mgła z osadem", 51: "Mżawka słaba", 53: "Mżawka umiarkowana", 55: "Mżawka gęsta",
+    61: "Deszcz słaby", 63: "Deszcz umiarkowany", 65: "Deszcz silny", 71: "Śnieg słaby", 73: "Śnieg umiarkowany",
+    75: "Śnieg silny", 80: "Przelotne opady", 81: "Przelotne opady umiarkowane", 82: "Przelotne opady silne",
+    95: "Burza", 96: "Burza z gradem", 99: "Burza z silnym gradem"
+  };
+
+  function card(c, data) {
+    const cur = data.current;
+    const desc = codeMap[cur.weather_code] || "—";
+    const t = Math.round(cur.temperature_2m);
+    const feels = Math.round(cur.apparent_temperature);
+    const wind = Math.round(cur.wind_speed_10m);
+    const hum = cur.relative_humidity_2m;
+    return `<article class="weather-card">
+      <h3>${c.name}</h3>
+      <div class="weather-temp">${t}°C</div>
+      <div class="weather-desc">${desc}</div>
+      <ul class="weather-meta">
+        <li>Odczuwalna: ${feels}°C</li>
+        <li>Wiatr: ${wind} km/h</li>
+        <li>Wilgotność: ${hum}%</li>
+      </ul>
+    </article>`;
+  }
+
+  const grid = document.getElementById("weather-grid");
+  Promise.all(cities.map(c =>
+    fetch(`https://api.open-meteo.com/v1/forecast?latitude=${c.lat}&longitude=${c.lon}&current=temperature_2m,apparent_temperature,relative_humidity_2m,wind_speed_10m,weather_code&timezone=Europe/Warsaw`)
+      .then(r => r.json()).then(d => card(c, d))
+  )).then(cards => {
+    grid.innerHTML = cards.join("");
+  }).catch(() => {
+    grid.innerHTML = "<p>Nie udało się pobrać danych pogodowych. Spróbuj ponownie za chwilę.</p>";
+  });
+})();
+</script>
+
+<p class="weather-note">Pełne prognozy i ostrzeżenia IMGW znajdziesz na <a href="https://meteo.imgw.pl" target="_blank" rel="noopener">meteo.imgw.pl</a> oraz <a href="https://www.meteo.pl" target="_blank" rel="noopener">meteo.pl</a>.</p></div>
       </article>
       <aside class="sidebar-stack">
         

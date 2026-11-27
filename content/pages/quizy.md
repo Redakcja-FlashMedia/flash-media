@@ -1,6 +1,7 @@
 ---
 title: "Quizy — sprawdź swoją wiedzę"
 description: "Krótkie quizy sportowe, o Łodzi i wydarzeniach. Nowe quizy dodajemy regularnie."
+format: html
 ---
 
 <div class="quiz-box">

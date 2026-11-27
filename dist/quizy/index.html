@@ -62,13 +62,54 @@
         </div>
         <h1 class="article-title">Quizy — sprawdź swoją wiedzę</h1>
         <p class="article-lead">Krótkie quizy sportowe, o Łodzi i wydarzeniach. Nowe quizy dodajemy regularnie.</p>
-        <div class="prose"><p>&lt;div class=&quot;quiz-box&quot;&gt; &lt;h2&gt;Quiz 1: Sport i Łódź&lt;/h2&gt; &lt;p class=&quot;quiz-note&quot;&gt;Zaznacz odpowiedzi i kliknij „Sprawdź&quot;, aby zobaczyć wynik.&lt;/p&gt;</p>
-<p>&lt;form id=&quot;quiz-form&quot;&gt; &lt;div class=&quot;quiz-q&quot;&gt; &lt;p&gt;&lt;strong&gt;1. W jakim mieście rozgrywany jest mecz derbowy Widzew — ŁKS?&lt;/strong&gt;&lt;/p&gt; &lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;q1&quot; value=&quot;a&quot;&gt; Warszawa&lt;/label&gt; &lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;q1&quot; value=&quot;b&quot;&gt; Łódź&lt;/label&gt; &lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;q1&quot; value=&quot;c&quot;&gt; Kraków&lt;/label&gt; &lt;/div&gt;</p>
-<p>&lt;div class=&quot;quiz-q&quot;&gt; &lt;p&gt;&lt;strong&gt;2. Ile czasu trwa standardowy mecz piłki nożnej (bez dogrywki)?&lt;/strong&gt;&lt;/p&gt; &lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;q2&quot; value=&quot;a&quot;&gt; 60 minut&lt;/label&gt; &lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;q2&quot; value=&quot;b&quot;&gt; 90 minut&lt;/label&gt; &lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;q2&quot; value=&quot;c&quot;&gt; 120 minut&lt;/label&gt; &lt;/div&gt;</p>
-<p>&lt;div class=&quot;quiz-q&quot;&gt; &lt;p&gt;&lt;strong&gt;3. Które miasto jest stolicą województwa łódzkiego?&lt;/strong&gt;&lt;/p&gt; &lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;q3&quot; value=&quot;a&quot;&gt; Łódź&lt;/label&gt; &lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;q3&quot; value=&quot;b&quot;&gt; Piotrków Trybunalski&lt;/label&gt; &lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;q3&quot; value=&quot;c&quot;&gt; Skierniewice&lt;/label&gt; &lt;/div&gt;</p>
-<p>&lt;button type=&quot;button&quot; id=&quot;quiz-check&quot; class=&quot;btn btn-accent&quot;&gt;Sprawdź&lt;/button&gt; &lt;p id=&quot;quiz-result&quot; class=&quot;quiz-result&quot;&gt;&lt;/p&gt; &lt;/form&gt; &lt;/div&gt;</p>
-<p>&lt;script&gt; (function () { const answers = { q1: &quot;b&quot;, q2: &quot;b&quot;, q3: &quot;a&quot; }; document.getElementById(&quot;quiz-check&quot;).addEventListener(&quot;click&quot;, function () { let score = 0, total = 0; Object.keys(answers).forEach(function (k) { total++; const sel = document.querySelector(&#39;input[name=&quot;&#39; + k + &#39;&quot;]:checked&#39;); if (sel &amp;&amp; sel.value === answers[k]) score++; }); const res = document.getElementById(&quot;quiz-result&quot;); res.textContent = &quot;Wynik: &quot; + score + &quot; / &quot; + total + (score === total ? &quot; — brawo!&quot; : &quot; — spróbuj jeszcze raz.&quot;); }); })(); &lt;/script&gt;</p>
-<p>&lt;p class=&quot;quiz-note&quot;&gt;Masz pomysł na quiz? Napisz do redakcji: &lt;a href=&quot;mailto:redakcja.flashmedia@icloud.com&quot;&gt;redakcja.flashmedia@icloud.com&lt;/a&gt;.&lt;/p&gt;</p></div>
+        <div class="prose"><div class="quiz-box">
+  <h2>Quiz 1: Sport i Łódź</h2>
+  <p class="quiz-note">Zaznacz odpowiedzi i kliknij „Sprawdź", aby zobaczyć wynik.</p>
+
+  <form id="quiz-form">
+    <div class="quiz-q">
+      <p><strong>1. W jakim mieście rozgrywany jest mecz derbowy Widzew — ŁKS?</strong></p>
+      <label><input type="radio" name="q1" value="a"> Warszawa</label>
+      <label><input type="radio" name="q1" value="b"> Łódź</label>
+      <label><input type="radio" name="q1" value="c"> Kraków</label>
+    </div>
+
+    <div class="quiz-q">
+      <p><strong>2. Ile czasu trwa standardowy mecz piłki nożnej (bez dogrywki)?</strong></p>
+      <label><input type="radio" name="q2" value="a"> 60 minut</label>
+      <label><input type="radio" name="q2" value="b"> 90 minut</label>
+      <label><input type="radio" name="q2" value="c"> 120 minut</label>
+    </div>
+
+    <div class="quiz-q">
+      <p><strong>3. Które miasto jest stolicą województwa łódzkiego?</strong></p>
+      <label><input type="radio" name="q3" value="a"> Łódź</label>
+      <label><input type="radio" name="q3" value="b"> Piotrków Trybunalski</label>
+      <label><input type="radio" name="q3" value="c"> Skierniewice</label>
+    </div>
+
+    <button type="button" id="quiz-check" class="btn btn-accent">Sprawdź</button>
+    <p id="quiz-result" class="quiz-result"></p>
+  </form>
+</div>
+
+<script>
+(function () {
+  const answers = { q1: "b", q2: "b", q3: "a" };
+  document.getElementById("quiz-check").addEventListener("click", function () {
+    let score = 0, total = 0;
+    Object.keys(answers).forEach(function (k) {
+      total++;
+      const sel = document.querySelector('input[name="' + k + '"]:checked');
+      if (sel && sel.value === answers[k]) score++;
+    });
+    const res = document.getElementById("quiz-result");
+    res.textContent = "Wynik: " + score + " / " + total + (score === total ? " — brawo!" : " — spróbuj jeszcze raz.");
+  });
+})();
+</script>
+
+<p class="quiz-note">Masz pomysł na quiz? Napisz do redakcji: <a href="mailto:redakcja.flashmedia@icloud.com">redakcja.flashmedia@icloud.com</a>.</p></div>
       </article>
       <aside class="sidebar-stack">
         

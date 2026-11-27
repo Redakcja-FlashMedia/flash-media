@@ -5,8 +5,8 @@ category: Kraj
 author: Redakcja Flash Media
 featured: false
 draft: false
-cover: /assets/covers/cover-kraj.jpg
-coverAlt: Grafika działu Polska — Flash Media
+cover: /assets/covers/cover-kraj-bank.jpg
+coverAlt: Budynek dawnego NBP w Warszawie (Wikimedia Commons)
 excerpt: Główny Urząd Statystyczny poinformował, że inflacja w Polsce okazała się niższa od oczekiwań analityków.
 instagramCaption: Inflacja niższa od prognoz
 ---

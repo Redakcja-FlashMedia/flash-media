@@ -6,7 +6,7 @@ author: Redakcja Flash Media
 featured: false
 draft: false
 cover: /assets/covers/cover-lewandowski.jpg
-coverAlt: Robert Lewandowski w akcji w meczu Bundesligi (Wikimedia Commons)
+coverAlt: Robert Lewandowski w meczu MLS NYCFC vs Chicago Fire, 25.07.2026 (Wikimedia Commons)
 excerpt: Robert Lewandowski walczy o mistrzostwo MLS z Chicago Fire. Sprawdź, gdzie i o której oglądać mecz z Charlotte FC.
 instagramCaption: Lewandowski w MLS — czy to będzie mistrzostwo?
 ---

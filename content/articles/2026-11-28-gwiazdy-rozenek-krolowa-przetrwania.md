@@ -5,7 +5,7 @@ category: "Życie gwiazd"
 author: "Redakcja Flash Media"
 featured: false
 draft: false
-cover: /assets/covers/cover-gwiazdy.jpg
+cover: /assets/covers/cover-rozenek.jpg
 coverAlt: Gwiazdy na czerwonym dywanie (Wikimedia Commons)
 excerpt: "Małgorzata Rozenek-Majdan pokazała pierwsze kadry z planu „Królowej przetrwania”. Zaskoczyła stylizacjami i dała przedsmak nowego show."
 instagramCaption: "Rozenek — Królowa przetrwania"

@@ -5,7 +5,7 @@ category: "Świat"
 author: "Redakcja Flash Media"
 featured: false
 draft: false
-cover: /assets/covers/cover-swiat.jpg
+cover: /assets/covers/cover-pekin.jpg
 coverAlt: Ziemia z perspektywy kosmosu (Wikimedia Commons)
 excerpt: "Gospodarka Chin rośnie, ale wyzwania pozostają. Sprawdź aktualną sytuację gospodarczą."
 instagramCaption: "Gospodarka Chin — aktualna sytuacja"

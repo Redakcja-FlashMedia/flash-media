@@ -5,7 +5,7 @@ category: "Życie gwiazd"
 author: "Redakcja Flash Media"
 featured: false
 draft: false
-cover: /assets/covers/cover-gwiazdy.jpg
+cover: /assets/covers/cover-koncert.jpg
 coverAlt: Helena Englert czyta fragmenty Ksiąg Jakubowych, Festiwal Góry Literatury 2024 (Wikimedia Commons)
 excerpt: "Festiwal muzyczny w Polsce. Gwiazdy na scenie. Sprawdź, co się wydarzyło."
 instagramCaption: "Festiwal muzyczny — gwiazdy na scenie"

@@ -5,8 +5,8 @@ category: "Świat"
 author: "Redakcja Flash Media"
 featured: false
 draft: false
-cover: /assets/covers/cover-swiat.jpg
-coverAlt: Ziemia z perspektywy kosmosu (Wikimedia Commons)
+cover: /assets/covers/cover-ue-flagi.jpg
+coverAlt: Flagi Unii Europejskiej przed budynkiem Berlaymont (Wikimedia Commons)
 excerpt: "Rozszerzenie UE. Nowe kraje kandydujące. Sprawdź aktualną sytuację."
 instagramCaption: "Rozszerzenie UE — nowi kandydaci"
 ---

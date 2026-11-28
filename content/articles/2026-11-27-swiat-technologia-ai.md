@@ -5,8 +5,8 @@ category: "Świat"
 author: "Redakcja Flash Media"
 featured: false
 draft: false
-cover: /assets/covers/cover-swiat.jpg
-coverAlt: Ziemia z perspektywy kosmosu (Wikimedia Commons)
+cover: /assets/covers/cover-ai.jpg
+coverAlt: Układ scalony pod mikroskopem (Wikimedia Commons)
 excerpt: "Sztuczna inteligencja zmienia świat. Sprawdź najnowsze trendy w AI."
 instagramCaption: "AI — najnowsze trendy"
 ---

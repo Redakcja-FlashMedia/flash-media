@@ -5,7 +5,7 @@ category: "Życie gwiazd"
 author: "Redakcja Flash Media"
 featured: false
 draft: false
-cover: /assets/covers/cover-gwiazdy.jpg
+cover: /assets/covers/cover-gwiazdy-drzymalska-villas.jpg
 coverAlt: Helena Englert czyta fragmenty Ksiąg Jakubowych, Festiwal Góry Literatury 2024 (Wikimedia Commons)
 excerpt: "Premiera filmu. Gwiazdy na czerwonym dywanie. Sprawdź, co się wydarzyło."
 instagramCaption: "Premiera filmu — gwiazdy na czerwonym dywanie"

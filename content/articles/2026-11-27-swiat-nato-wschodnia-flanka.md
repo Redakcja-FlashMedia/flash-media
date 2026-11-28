@@ -5,7 +5,7 @@ category: "Świat"
 author: "Redakcja Flash Media"
 featured: false
 draft: false
-cover: /assets/covers/cover-swiat.jpg
+cover: /assets/covers/cover-nato.jpg
 coverAlt: Ziemia z perspektywy kosmosu (Wikimedia Commons)
 excerpt: "NATO ogłosiło wzmocnienie wschodniej flanki. Co to oznacza dla Polski i regionu?"
 instagramCaption: "NATO wzmacnia wschodnią flankę"

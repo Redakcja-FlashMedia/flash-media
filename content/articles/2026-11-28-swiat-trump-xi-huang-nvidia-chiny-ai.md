@@ -5,7 +5,7 @@ category: "Świat"
 author: "Redakcja Flash Media"
 featured: false
 draft: false
-cover: /assets/covers/cover-swiat.jpg
+cover: /assets/covers/cover-pekin.jpg
 coverAlt: Świat — wydarzenia międzynarodowe (Wikimedia Commons)
 excerpt: "Donald Trump objął Xi Jinpinga i poparł powrót Jensena Huanga do Nvidii. Krytycy Chin ostrzegają przed wyścigiem o dominację w AI."
 instagramCaption: "Trump, Xi i Huang — wyścig o AI"

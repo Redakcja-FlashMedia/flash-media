@@ -5,8 +5,8 @@ category: "Świat"
 author: "Redakcja Flash Media"
 featured: false
 draft: false
-cover: /assets/covers/cover-swiat.jpg
-coverAlt: Ziemia z perspektywy kosmosu (Wikimedia Commons)
+cover: /assets/covers/cover-trump.jpg
+coverAlt: Oficjalny portret Donalda Trumpa (Wikimedia Commons)
 excerpt: "Donald Trump wypowiedział się na temat stałej amerykańskiej bazy w Polsce. Kluczowe pytanie: kto zapłaci za jej utrzymanie?"
 instagramCaption: "Baza USA w Polsce — kto zapłaci?"
 ---

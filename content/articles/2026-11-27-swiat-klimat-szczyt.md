@@ -5,7 +5,7 @@ category: "Świat"
 author: "Redakcja Flash Media"
 featured: false
 draft: false
-cover: /assets/covers/cover-swiat.jpg
+cover: /assets/covers/cover-klimat.jpg
 coverAlt: Ziemia z perspektywy kosmosu (Wikimedia Commons)
 excerpt: "Szczyt klimatyczny. Świat walczy ze zmianami klimatu. Sprawdź najnowsze decyzje."
 instagramCaption: "Szczyt klimatyczny — walka ze zmianami klimatu"

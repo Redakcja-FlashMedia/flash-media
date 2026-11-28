@@ -5,7 +5,7 @@ category: "Świat"
 author: "Redakcja Flash Media"
 featured: false
 draft: false
-cover: /assets/covers/cover-swiat.jpg
+cover: /assets/covers/cover-kremlin.jpg
 coverAlt: Ziemia z perspektywy kosmosu (Wikimedia Commons)
 excerpt: "Sytuacja w Rosji. Putin i polityka wewnętrzna. Sprawdź najnowsze doniesienia."
 instagramCaption: "Rosja — sytuacja wewnętrzna"

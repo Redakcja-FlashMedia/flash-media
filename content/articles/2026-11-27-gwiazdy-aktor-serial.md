@@ -5,7 +5,7 @@ category: "Życie gwiazd"
 author: "Redakcja Flash Media"
 featured: false
 draft: false
-cover: /assets/covers/cover-gwiazdy.jpg
+cover: /assets/covers/cover-gwiazdy-komarnicka-rozwod.jpg
 coverAlt: Helena Englert czyta fragmenty Ksiąg Jakubowych, Festiwal Góry Literatury 2024 (Wikimedia Commons)
 excerpt: "Znany aktor w nowym serialu. Sprawdź, co wiemy o produkcji."
 instagramCaption: "Znany aktor — nowy serial"

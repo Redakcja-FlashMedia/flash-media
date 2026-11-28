@@ -5,7 +5,7 @@ category: "Życie gwiazd"
 author: "Redakcja Flash Media"
 featured: false
 draft: false
-cover: /assets/covers/cover-gwiazdy.jpg
+cover: /assets/covers/cover-gwiazdy-szpak-serce.jpg
 coverAlt: Helena Englert czyta fragmenty Ksiąg Jakubowych, Festiwal Góry Literatury 2024 (Wikimedia Commons)
 excerpt: "Znany influencer zapowiada nowy projekt. Sprawdź, co wiemy."
 instagramCaption: "Influencer — nowy projekt"

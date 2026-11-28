@@ -5,7 +5,7 @@ category: "Świat"
 author: "Redakcja Flash Media"
 featured: false
 draft: false
-cover: /assets/covers/cover-swiat.jpg
+cover: /assets/covers/cover-ukraina-wojna.jpg
 coverAlt: Ziemia z perspektywy kosmosu (Wikimedia Commons)
 excerpt: "Najnowsze doniesienia z frontu w Ukrainie. Sprawdź aktualną sytuację."
 instagramCaption: "Wojna w Ukrainie — najnowsze doniesienia"

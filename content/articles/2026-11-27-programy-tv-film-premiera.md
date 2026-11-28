@@ -5,7 +5,7 @@ category: "Programy TV"
 author: "Redakcja Flash Media"
 featured: false
 draft: false
-cover: /assets/covers/cover-tv-studio.jpg
+cover: /assets/covers/cover-premiera.jpg
 coverAlt: polscy policjanci i radiowozy (Wikimedia Commons)
 excerpt: "Premiera filmu w telewizji. Sprawdź, co warto obejrzeć."
 instagramCaption: "Premiera filmu w TV"

@@ -5,8 +5,8 @@ category: "Życie gwiazd"
 author: "Redakcja Flash Media"
 featured: false
 draft: false
-cover: /assets/covers/cover-gwiazdy.jpg
-coverAlt: Helena Englert czyta fragmenty Ksiąg Jakubowych, Festiwal Góry Literatury 2024 (Wikimedia Commons)
+cover: /assets/covers/cover-kwiatkowski.jpg
+coverAlt: Dawid Kwiatkowski na Polsat Superhit Festival 2023 (Wikimedia Commons)
 excerpt: "Dawid Kwiatkowski zagrał koncert w łódzkiej Wytwórni. Sala wypełniła się fanami. Zobacz, jak wyglądało wydarzenie."
 instagramCaption: "Dawid Kwiatkowski w Łodzi"
 ---

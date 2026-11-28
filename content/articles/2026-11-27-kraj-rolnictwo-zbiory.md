@@ -5,8 +5,8 @@ category: "Kraj"
 author: "Redakcja Flash Media"
 featured: false
 draft: false
-cover: /assets/covers/cover-kraj.jpg
-coverAlt: Grafika działu Kraj — Flash Media
+cover: /assets/covers/cover-harvest.jpg
+coverAlt: Żniwa w Polsce (Wikimedia Commons)
 excerpt: "Zbiory w Polsce. Rolnicy podsumowują sezon. Sprawdź, jak wyglądała tegoroczna produkcja."
 instagramCaption: "Zbiory w Polsce — podsumowanie sezonu"
 ---

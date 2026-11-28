@@ -6,84 +6,164 @@
     <description>Niezależny portal informacyjny relacjonujący najważniejsze wydarzenia sportowe w Polsce i na świecie oraz koncerty i festiwale muzyczne.</description>
     <language>pl-PL</language>
     <item>
-        <title>Startuje Flash Media — nowy portal informacyjny</title>
-        <link>https://flash-media.pages.dev/artykuly/start-portalu-flash-media/</link>
-        <guid>https://flash-media.pages.dev/artykuly/start-portalu-flash-media/</guid>
-        <pubDate>Fri, 27 Nov 2026 17:00:00 GMT</pubDate>
-        <category>Wydarzenia</category>
-        <description>Uruchamiamy nowy serwis informacyjny: sport z Polski i świata, wiadomości z Łodzi i kraju, życie gwiazd, programy TV, pogoda i quizy.</description>
-      </item>
-<item>
-        <title>„Gliniarze” — odcinek 1275: Dziecko Natalii uprowadzone</title>
-        <link>https://flash-media.pages.dev/artykuly/programy-tv-gliniarze/</link>
-        <guid>https://flash-media.pages.dev/artykuly/programy-tv-gliniarze/</guid>
-        <pubDate>Fri, 27 Nov 2026 07:30:00 GMT</pubDate>
+        <title>Jimek i orkiestra na Polsacie. Historia polskiego hip-hopu — rozdział III</title>
+        <link>https://flash-media.pages.dev/artykuly/programy-tv-jimek-orkiestra-hiphop-polsat/</link>
+        <guid>https://flash-media.pages.dev/artykuly/programy-tv-jimek-orkiestra-hiphop-polsat/</guid>
+        <pubDate>Sat, 28 Nov 2026 21:00:00 GMT</pubDate>
         <category>Programy TV</category>
-        <description>W nowym odcinku serialu „Gliniarze” dziecko Natalii zostaje uprowadzone. Co wydarzy się dalej?</description>
+        <description>Koncert Jimek/Orkiestra/Goście na Polsacie. Historia polskiego hip-hopu — rozdział III, ostatni. Muzyczne widowisko 28 listopada.</description>
       </item>
 <item>
-        <title>Helena Englert „rozwaliła system”. Pierwszy raz w historii</title>
-        <link>https://flash-media.pages.dev/artykuly/gwiazdy-helena-englert/</link>
-        <guid>https://flash-media.pages.dev/artykuly/gwiazdy-helena-englert/</guid>
-        <pubDate>Fri, 27 Nov 2026 07:20:00 GMT</pubDate>
+        <title>Komisarz Alex — odc. 332 „Złoty cielec”. Nowy sezon kryminalnego hitu TVP1</title>
+        <link>https://flash-media.pages.dev/artykuly/programy-tv-komisarz-alex-odc-332/</link>
+        <guid>https://flash-media.pages.dev/artykuly/programy-tv-komisarz-alex-odc-332/</guid>
+        <pubDate>Sat, 28 Nov 2026 19:25:00 GMT</pubDate>
+        <category>Programy TV</category>
+        <description>Komisarz Alex odc. 332 „Złoty cielec” na TVP1. Nowy sezon kryminalnego serialu z psem w roli głównej.</description>
+      </item>
+<item>
+        <title>Kabaret na żywo na Polsacie. „Młodzi i moralni” — odc. 185</title>
+        <link>https://flash-media.pages.dev/artykuly/programy-tv-kabaret-na-zywo-polsat/</link>
+        <guid>https://flash-media.pages.dev/artykuly/programy-tv-kabaret-na-zywo-polsat/</guid>
+        <pubDate>Sat, 28 Nov 2026 18:55:00 GMT</pubDate>
+        <category>Programy TV</category>
+        <description>Kabaret na żywo na Polsacie: „Młodzi i moralni”, odc. 185. Satyra i humor na antenie w sobotni wieczór.</description>
+      </item>
+<item>
+        <title>The Voice of Poland XVII: live 28 listopada. Kto przejdzie dalej?</title>
+        <link>https://flash-media.pages.dev/artykuly/programy-tv-voice-of-poland-live/</link>
+        <guid>https://flash-media.pages.dev/artykuly/programy-tv-voice-of-poland-live/</guid>
+        <pubDate>Sat, 28 Nov 2026 18:00:00 GMT</pubDate>
+        <category>Programy TV</category>
+        <description>The Voice of Poland XVII: odcinek 17 na żywo 28 listopada na TVP2. Uczestnicy walczą o przejście do kolejnego etapu.</description>
+      </item>
+<item>
+        <title>Małgorzata Rozenek-Majdan pokazała pierwsze kadry z „Królowej przetrwania”</title>
+        <link>https://flash-media.pages.dev/artykuly/gwiazdy-rozenek-krolowa-przetrwania/</link>
+        <guid>https://flash-media.pages.dev/artykuly/gwiazdy-rozenek-krolowa-przetrwania/</guid>
+        <pubDate>Sat, 28 Nov 2026 13:00:00 GMT</pubDate>
         <category>Życie gwiazd</category>
-        <description>Helena Englert dokonała czegoś, co po raz pierwszy w historii wywołało duże poruszenie w show-biznesie.</description>
+        <description>Małgorzata Rozenek-Majdan pokazała pierwsze kadry z planu „Królowej przetrwania”. Zaskoczyła stylizacjami i dała przedsmak nowego show.</description>
       </item>
 <item>
-        <title>Polska ostrzega Ukrainę ws. drogi do UE</title>
-        <link>https://flash-media.pages.dev/artykuly/polska-ukraina-droga-ue/</link>
-        <guid>https://flash-media.pages.dev/artykuly/polska-ukraina-droga-ue/</guid>
-        <pubDate>Fri, 27 Nov 2026 07:10:00 GMT</pubDate>
+        <title>Trump zaskakuje krytyków Chin. Objęcie Xi i Huang stawia na AI</title>
+        <link>https://flash-media.pages.dev/artykuly/swiat-trump-xi-huang-nvidia-chiny-ai/</link>
+        <guid>https://flash-media.pages.dev/artykuly/swiat-trump-xi-huang-nvidia-chiny-ai/</guid>
+        <pubDate>Sat, 28 Nov 2026 13:00:00 GMT</pubDate>
+        <category>Świat</category>
+        <description>Donald Trump objął Xi Jinpinga i poparł powrót Jensena Huanga do Nvidii. Krytycy Chin ostrzegają przed wyścigiem o dominację w AI.</description>
+      </item>
+<item>
+        <title>MSWiA przedłuża strefę buforową przy granicy z Białorusią o kolejne 90 dni</title>
+        <link>https://flash-media.pages.dev/artykuly/kraj-strefa-buforowa-bialorus-mswia/</link>
+        <guid>https://flash-media.pages.dev/artykuly/kraj-strefa-buforowa-bialorus-mswia/</guid>
+        <pubDate>Sat, 28 Nov 2026 12:30:00 GMT</pubDate>
         <category>Kraj</category>
-        <description>Polska zwróciła się do Ukrainy z ostrzeżeniem dotyczącym warunków procesu akcesyjnego do Unii Europejskiej.</description>
+        <description>Ministerstwo Spraw Wewnętrznych i Administracji przedłużyło strefę buforową przy granicy z Białorusią o kolejne 90 dni. Decyzja ma związek z trwającym kryzysem migracyjnym.</description>
       </item>
 <item>
-        <title>Inflacja w Polsce niższa od prognoz. GUS podał nowe dane</title>
-        <link>https://flash-media.pages.dev/artykuly/polska-inflacja-gus/</link>
-        <guid>https://flash-media.pages.dev/artykuly/polska-inflacja-gus/</guid>
-        <pubDate>Fri, 27 Nov 2026 07:00:00 GMT</pubDate>
-        <category>Kraj</category>
-        <description>Główny Urząd Statystyczny poinformował, że inflacja w Polsce okazała się niższa od oczekiwań analityków.</description>
+        <title>Emilia Komarnicka i Redbad Klynstra dostali rozwód. Koniec małżeństwa gwiazd</title>
+        <link>https://flash-media.pages.dev/artykuly/gwiazdy-komarnicka-klynstra-rozwod/</link>
+        <guid>https://flash-media.pages.dev/artykuly/gwiazdy-komarnicka-klynstra-rozwod/</guid>
+        <pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
+        <category>Życie gwiazd</category>
+        <description>Sąd Okręgowy Warszawa-Praga wydał wyrok rozwiązujący małżeństwo Emilii Komarnickiej i Redbada Klynstry. Para będzie dzielić opiekę nad dziećmi.</description>
       </item>
 <item>
-        <title>Lekarze z Kopernika wykonali nowatorski zabieg kręgosłupa jako pierwsi w Polsce</title>
-        <link>https://flash-media.pages.dev/artykuly/lodz-szpital-kopernika-zabieg/</link>
-        <guid>https://flash-media.pages.dev/artykuly/lodz-szpital-kopernika-zabieg/</guid>
-        <pubDate>Fri, 27 Nov 2026 06:50:00 GMT</pubDate>
-        <category>Kraj</category>
-        <description>Zespół szpitala im. Kopernika w Łodzi przeprowadził nowatorski zabieg kręgosłupa — pierwszy taki w Polsce.</description>
-      </item>
-<item>
-        <title>Nowa droga rowerowa z Łodzi na Mazowsze. Aż 70 km przez 11 gmin</title>
-        <link>https://flash-media.pages.dev/artykuly/lodz-droga-rowerowa/</link>
-        <guid>https://flash-media.pages.dev/artykuly/lodz-droga-rowerowa/</guid>
-        <pubDate>Fri, 27 Nov 2026 06:40:00 GMT</pubDate>
-        <category>Kraj</category>
-        <description>Powstaje nowa trasa rowerowa łącząca Łódź z Mazowszem. Inwestycja obejmie 11 gmin i 70 km dróg.</description>
-      </item>
-<item>
-        <title>Mistrzostwa świata powiększone. FIFA podjęła decyzję ws. mundialu</title>
-        <link>https://flash-media.pages.dev/artykuly/fifa-mundial-powiekszony/</link>
-        <guid>https://flash-media.pages.dev/artykuly/fifa-mundial-powiekszony/</guid>
-        <pubDate>Fri, 27 Nov 2026 06:30:00 GMT</pubDate>
+        <title>Sebastian Białecki po wyeliminowaniu Gerwyna Price&#39;a. Polak walczy dalej w Players Championship Finals</title>
+        <link>https://flash-media.pages.dev/artykuly/sport-bialecki-darts-players-championship/</link>
+        <guid>https://flash-media.pages.dev/artykuly/sport-bialecki-darts-players-championship/</guid>
+        <pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
         <category>Sport</category>
-        <description>FIFA ogłosiła decyzję o powiększeniu mistrzostw świata. Wiemy, kto będzie gospodarzem kolejnego turnieju.</description>
+        <description>Sebastian Białecki wyeliminował Gerwyna Price&#39;a w Players Championship Finals 2026. W drugiej rundzie czeka go Jeffrey de Graaf.</description>
       </item>
 <item>
-        <title>Polscy skoczkowie słabi w Lillehammer. Tomasiak bez błysku, ale z punktami</title>
-        <link>https://flash-media.pages.dev/artykuly/skoki-lillehammer-polacy/</link>
-        <guid>https://flash-media.pages.dev/artykuly/skoki-lillehammer-polacy/</guid>
-        <pubDate>Fri, 27 Nov 2026 06:20:00 GMT</pubDate>
-        <category>Sport</category>
-        <description>Polscy skoczkowie nie zachwycili w Lillehammer. Najlepszy z nich zdobył punkty, ale daleko mu było do czołówki.</description>
+        <title>Wybory w Hiszpanii. 38,6 mln Hiszpanów zdecyduje o przyszłości rządu Sancheza</title>
+        <link>https://flash-media.pages.dev/artykuly/swiat-hiszpania-wybory-29n-sanchez/</link>
+        <guid>https://flash-media.pages.dev/artykuly/swiat-hiszpania-wybory-29n-sanchez/</guid>
+        <pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
+        <category>Świat</category>
+        <description>Ponad 38,6 mln Hiszpanów zagłosuje w niedzielę w wyborach, które mogą przynieść zmianę rządu lub przedłużyć władzę Pedro Sancheza.</description>
       </item>
 <item>
-        <title>Lewandowski rusza po mistrzostwo MLS. Chicago Fire gra z Charlotte FC</title>
-        <link>https://flash-media.pages.dev/artykuly/lewandowski-mls-chicago-fire/</link>
-        <guid>https://flash-media.pages.dev/artykuly/lewandowski-mls-chicago-fire/</guid>
-        <pubDate>Fri, 27 Nov 2026 06:10:00 GMT</pubDate>
+        <title>Marsz Kobiet w Warszawie. Aktywistki apelują do prezydenta ws. aborcji</title>
+        <link>https://flash-media.pages.dev/artykuly/kraj-marsz-kobiet-warszawa-aborcja/</link>
+        <guid>https://flash-media.pages.dev/artykuly/kraj-marsz-kobiet-warszawa-aborcja/</guid>
+        <pubDate>Sat, 28 Nov 2026 11:30:00 GMT</pubDate>
+        <category>Kraj</category>
+        <description>W Warszawie odbył się Marsz Kobiet. Aktywistki apelują do prezydenta Karola Nawrockiego o podpisanie dwóch ustaw liberalizujących przepisy aborcyjne.</description>
+      </item>
+<item>
+        <title>Michał Szpak wyznał: „Mam złamane serce”. Fani ruszyli z pocieszeniem</title>
+        <link>https://flash-media.pages.dev/artykuly/gwiazdy-szpak-zlamane-serce/</link>
+        <guid>https://flash-media.pages.dev/artykuly/gwiazdy-szpak-zlamane-serce/</guid>
+        <pubDate>Sat, 28 Nov 2026 11:00:00 GMT</pubDate>
+        <category>Życie gwiazd</category>
+        <description>Michał Szpak podzielił się z fanami szczerym wyznaniem o złamanym sercu. Jego wpis wywołał lawinę komentarzy i słów wsparcia.</description>
+      </item>
+<item>
+        <title>Polska może zrezygnować z mistrzostw Europy w skokach do wody w Rzeszowie</title>
+        <link>https://flash-media.pages.dev/artykuly/sport-polska-me-skoki-do-wody-rzeszow/</link>
+        <guid>https://flash-media.pages.dev/artykuly/sport-polska-me-skoki-do-wody-rzeszow/</guid>
+        <pubDate>Sat, 28 Nov 2026 11:00:00 GMT</pubDate>
         <category>Sport</category>
-        <description>Robert Lewandowski walczy o mistrzostwo MLS z Chicago Fire. Sprawdź, gdzie i o której oglądać mecz z Charlotte FC.</description>
+        <description>Polska może zrezygnować z organizacji mistrzostw Europy w skokach do wody w Rzeszowie. Prezeska PZP Otylia Jędrzejczak wskazuje na wymogi European Aquatics ws. rosyjskich sportowców.</description>
+      </item>
+<item>
+        <title>Netanyahu proponuje unię z rywalem Eisenkotem. Izrael w politycznym impasie</title>
+        <link>https://flash-media.pages.dev/artykuly/swiat-izrael-netanyahu-eisenkot-koalicja/</link>
+        <guid>https://flash-media.pages.dev/artykuly/swiat-izrael-netanyahu-eisenkot-koalicja/</guid>
+        <pubDate>Sat, 28 Nov 2026 11:00:00 GMT</pubDate>
+        <category>Świat</category>
+        <description>Benjamin Netanyahu, zagrożony utratą władzy, zaproponował unię z rywalem Gadi Eisenkotem. Izrael pogrążony w politycznym impasie po niekonkluzywnych wyborach.</description>
+      </item>
+<item>
+        <title>Silny mróz i zamiecie śnieżne. IMGW ostrzega cztery województwa</title>
+        <link>https://flash-media.pages.dev/artykuly/kraj-imgw-mroz-zamiecie-ostrzezenia/</link>
+        <guid>https://flash-media.pages.dev/artykuly/kraj-imgw-mroz-zamiecie-ostrzezenia/</guid>
+        <pubDate>Sat, 28 Nov 2026 10:30:00 GMT</pubDate>
+        <category>Kraj</category>
+        <description>IMGW wydało ostrzeżenia przed silnym mrozem i zamieciami śnieżnymi dla czterech województw. Temperatury mogą spaść poniżej -15°C.</description>
+      </item>
+<item>
+        <title>Sandra Drzymalska jako Violetta Villas. Premiera filmu o legendzie polskiej sceny</title>
+        <link>https://flash-media.pages.dev/artykuly/gwiazdy-drzymalska-villas-premiera-filmu/</link>
+        <guid>https://flash-media.pages.dev/artykuly/gwiazdy-drzymalska-villas-premiera-filmu/</guid>
+        <pubDate>Sat, 28 Nov 2026 10:00:00 GMT</pubDate>
+        <category>Życie gwiazd</category>
+        <description>27 listopada odbyła się premiera filmu o Violetcie Villas. Sandra Drzymalska zagrała główną rolę, a na czerwonym dywanie pojawiły się gwiazdy.</description>
+      </item>
+<item>
+        <title>Finał Pucharu Davisa w Bolonii. Włochy grają z Hiszpanią o czwarty z rzędu tytuł</title>
+        <link>https://flash-media.pages.dev/artykuly/sport-puchar-davisa-wlochy-hiszpania/</link>
+        <guid>https://flash-media.pages.dev/artykuly/sport-puchar-davisa-wlochy-hiszpania/</guid>
+        <pubDate>Sat, 28 Nov 2026 10:00:00 GMT</pubDate>
+        <category>Sport</category>
+        <description>W finale Pucharu Davisa w Bolonii Włochy zmierzą się z Hiszpanią. Italia walczy o czwarty z rzędu tytuł, znów bez Jannika Sinnera.</description>
+      </item>
+<item>
+        <title>Starcia w Tiranie. Tysiące żądają dymisji premiera Edi Ramy</title>
+        <link>https://flash-media.pages.dev/artykuly/swiat-albania-protesty-tirana-rama/</link>
+        <guid>https://flash-media.pages.dev/artykuly/swiat-albania-protesty-tirana-rama/</guid>
+        <pubDate>Sat, 28 Nov 2026 10:00:00 GMT</pubDate>
+        <category>Świat</category>
+        <description>W Tiranie doszło do starć między protestującymi a policją. Tysiące osób żądają dymisji premiera Edi Ramy. Demonstracje trwają od października.</description>
+      </item>
+<item>
+        <title>Prezydent zabiera Polakom nawet 3,5 tys. zł. Sejm spróbuje odrzucić weto?</title>
+        <link>https://flash-media.pages.dev/artykuly/kraj-prezydent-weto-budzet-3500/</link>
+        <guid>https://flash-media.pages.dev/artykuly/kraj-prezydent-weto-budzet-3500/</guid>
+        <pubDate>Sat, 28 Nov 2026 09:30:00 GMT</pubDate>
+        <category>Kraj</category>
+        <description>Prezydent Karol Nawrocki zawetował ustawę budżetową. Opozycja szacuje, że weto może kosztować Polaków nawet 3,5 tys. zł. Sejm spróbuje odrzucić weto?</description>
+      </item>
+<item>
+        <title>Finał „Tańca z gwiazdami” 29 listopada. Helena Englert walczy o Kryształową Kulę</title>
+        <link>https://flash-media.pages.dev/artykuly/gwiazdy-helena-englert-tzg-final/</link>
+        <guid>https://flash-media.pages.dev/artykuly/gwiazdy-helena-englert-tzg-final/</guid>
+        <pubDate>Sat, 28 Nov 2026 09:00:00 GMT</pubDate>
+        <category>Życie gwiazd</category>
+        <description>Finał 19. edycji „Tańca z gwiazdami” już 29 listopada. Helena Englert walczy o Kryształową Kulę po świetnym półfinale.</description>
       </item>
   </channel>
 </rss>

@@ -5,7 +5,7 @@ category: "Programy TV"
 author: "Redakcja Flash Media"
 featured: false
 draft: false
-cover: /assets/covers/cover-tv.jpg
+cover: /assets/covers/cover-tv-studio.jpg
 coverAlt: Studio telewizyjne (Wikimedia Commons)
 excerpt: "The Voice of Poland XVII: odcinek 17 na żywo 28 listopada na TVP2. Uczestnicy walczą o przejście do kolejnego etapu."
 instagramCaption: "The Voice of Poland XVII — live 28.11"

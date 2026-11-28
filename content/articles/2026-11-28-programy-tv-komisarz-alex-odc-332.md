@@ -5,7 +5,7 @@ category: "Programy TV"
 author: "Redakcja Flash Media"
 featured: false
 draft: false
-cover: /assets/covers/cover-tv.jpg
+cover: /assets/covers/cover-tv-policja.jpg
 coverAlt: Studio telewizyjne (Wikimedia Commons)
 excerpt: "Komisarz Alex odc. 332 „Złoty cielec” na TVP1. Nowy sezon kryminalnego serialu z psem w roli głównej."
 instagramCaption: "Komisarz Alex — odc. 332"

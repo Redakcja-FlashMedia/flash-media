@@ -5,7 +5,7 @@ category: "Sport"
 author: "Redakcja Flash Media"
 featured: false
 draft: false
-cover: /assets/covers/cover-sport.jpg
+cover: /assets/covers/cover-pilka.jpg
 coverAlt: Grafika działu Sport — Flash Media
 excerpt: "PKO Ekstraklasa: sprawdź wyniki i tabelę. Kto prowadzi w lidze?"
 instagramCaption: "Ekstraklasa — wyniki i tabela"

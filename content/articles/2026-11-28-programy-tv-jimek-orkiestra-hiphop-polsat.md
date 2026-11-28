@@ -5,7 +5,7 @@ category: "Programy TV"
 author: "Redakcja Flash Media"
 featured: false
 draft: false
-cover: /assets/covers/cover-tv.jpg
+cover: /assets/covers/cover-tv-studio.jpg
 coverAlt: Studio telewizyjne (Wikimedia Commons)
 excerpt: "Koncert Jimek/Orkiestra/Goście na Polsacie. Historia polskiego hip-hopu — rozdział III, ostatni. Muzyczne widowisko 28 listopada."
 instagramCaption: "Jimek — historia polskiego hip-hopu"

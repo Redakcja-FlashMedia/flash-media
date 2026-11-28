@@ -5,7 +5,7 @@ category: "Sport"
 author: "Redakcja Flash Media"
 featured: false
 draft: false
-cover: /assets/covers/cover-sport.jpg
+cover: /assets/covers/cover-siatkowka.jpg
 coverAlt: Grafika działu Sport — Flash Media
 excerpt: "Reprezentacja Polski w siatkówce w akcji. Sprawdź wyniki i analizę."
 instagramCaption: "Siatkówka — reprezentacja Polski"

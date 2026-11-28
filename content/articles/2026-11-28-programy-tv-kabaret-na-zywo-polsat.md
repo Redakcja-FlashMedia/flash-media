@@ -5,7 +5,7 @@ category: "Programy TV"
 author: "Redakcja Flash Media"
 featured: false
 draft: false
-cover: /assets/covers/cover-tv.jpg
+cover: /assets/covers/cover-tv-studio.jpg
 coverAlt: Studio telewizyjne (Wikimedia Commons)
 excerpt: "Kabaret na żywo na Polsacie: „Młodzi i moralni”, odc. 185. Satyra i humor na antenie w sobotni wieczór."
 instagramCaption: "Kabaret na żywo — Młodzi i moralni"

@@ -5,7 +5,7 @@ category: "Sport"
 author: "Redakcja Flash Media"
 featured: false
 draft: false
-cover: /assets/covers/cover-sport.jpg
+cover: /assets/covers/cover-tenis.jpg
 coverAlt: Grafika działu Sport — Flash Media
 excerpt: "Iga Świątek walczy o kolejny tytuł. Tenisowe emocje na światowych kortach."
 instagramCaption: "Iga Świątek — tenisowe emocje"

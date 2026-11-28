@@ -5,7 +5,7 @@ category: "Programy TV"
 author: "Redakcja Flash Media"
 featured: false
 draft: false
-cover: /assets/covers/cover-tv.jpg
+cover: /assets/covers/cover-tv-policja.jpg
 coverAlt: polscy policjanci i radiowozy (Wikimedia Commons)
 excerpt: "W nowym odcinku serialu „Gliniarze” dziecko Natalii zostaje uprowadzone. Co wydarzy się dalej?"
 instagramCaption: "Gliniarze odc. 1275"

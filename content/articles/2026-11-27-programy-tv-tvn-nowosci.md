@@ -5,7 +5,7 @@ category: "Programy TV"
 author: "Redakcja Flash Media"
 featured: false
 draft: false
-cover: /assets/covers/cover-tv.jpg
+cover: /assets/covers/cover-tv-studio.jpg
 coverAlt: polscy policjanci i radiowozy (Wikimedia Commons)
 excerpt: "Nowości w ramówce TVN. Sprawdź, co warto obejrzeć w tym tygodniu."
 instagramCaption: "TVN — nowości w ramówce"

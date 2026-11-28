@@ -5,7 +5,7 @@ category: "Programy TV"
 author: "Redakcja Flash Media"
 featured: false
 draft: false
-cover: /assets/covers/cover-tv.jpg
+cover: /assets/covers/cover-tv-studio.jpg
 coverAlt: polscy policjanci i radiowozy (Wikimedia Commons)
 excerpt: "Seriale w Polsce. Nowości i kontynuacje. Sprawdź, co warto obejrzeć."
 instagramCaption: "Seriale — nowości i kontynuacje"

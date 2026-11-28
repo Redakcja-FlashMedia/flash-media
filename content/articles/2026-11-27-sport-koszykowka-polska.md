@@ -5,7 +5,7 @@ category: "Sport"
 author: "Redakcja Flash Media"
 featured: false
 draft: false
-cover: /assets/covers/cover-sport.jpg
+cover: /assets/covers/cover-koszykowka.jpg
 coverAlt: Grafika działu Sport — Flash Media
 excerpt: "Reprezentacja Polski w koszykówce walczy o punkty. Sprawdź wyniki."
 instagramCaption: "Koszykówka — reprezentacja Polski"

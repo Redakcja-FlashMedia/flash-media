@@ -5,7 +5,7 @@ category: "Kraj"
 author: "Redakcja Flash Media"
 featured: false
 draft: false
-cover: /assets/covers/cover-kraj.jpg
+cover: /assets/covers/cover-energia.jpg
 coverAlt: Grafika działu Kraj — Flash Media
 excerpt: "Ceny energii w Polsce. Sprawdź, co z rachunkami i taryfami."
 instagramCaption: "Ceny energii — co z rachunkami?"

@@ -5,7 +5,7 @@ category: "Kraj"
 author: "Redakcja Flash Media"
 featured: false
 draft: false
-cover: /assets/covers/cover-kraj.jpg
+cover: /assets/covers/cover-zima.jpg
 coverAlt: Grafika działu Kraj — Flash Media
 excerpt: "IMGW wydało ostrzeżenie przed mrozem i śniegiem. Zima nadciąga nad Polskę. Sprawdź prognozę."
 instagramCaption: "Zima nadciąga nad Polskę"

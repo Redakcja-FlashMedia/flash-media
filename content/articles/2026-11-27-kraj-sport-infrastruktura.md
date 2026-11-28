@@ -5,7 +5,7 @@ category: "Kraj"
 author: "Redakcja Flash Media"
 featured: false
 draft: false
-cover: /assets/covers/cover-kraj.jpg
+cover: /assets/covers/cover-sport.jpg
 coverAlt: Grafika działu Kraj — Flash Media
 excerpt: "Nowe obiekty sportowe w Polsce. Infrastruktura sportowa się rozwija. Sprawdź szczegóły."
 instagramCaption: "Infrastruktura sportowa w Polsce"

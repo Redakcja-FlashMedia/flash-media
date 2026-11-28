@@ -5,7 +5,7 @@ category: "Kraj"
 author: "Redakcja Flash Media"
 featured: false
 draft: false
-cover: /assets/covers/cover-kraj.jpg
+cover: /assets/covers/cover-wypadek.jpg
 coverAlt: Grafika działu Kraj — Flash Media
 excerpt: "Tragiczny wypadek na drodze krajowej. Służby ratunkowe na miejscu. Sprawdź szczegóły."
 instagramCaption: "Wypadek na drodze krajowej"
